@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.6.0（2026-12-16 台灣文化批次 4 十篇入 index 第 47–56 項，PR #10 merge；前版 v2.5.0 批次 3 九篇）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.7.0（2026-12-16 AI 與工具批次 1 七頁入 index 第 57–63 項；前版 v2.6.0 台灣文化批次 4）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -77,6 +77,13 @@
 | 54 | 吳聰敏課程影音頻道 | `notes/taiwan-culture/wu-tsung-min-youtube-course.md` | 公開版 |
 | 55 | 國籍命令與平埔身分 | `notes/taiwan-culture/nationality-order-pingpu-status.md` | 公開版 |
 | 56 | 客人不是客家人 | `notes/taiwan-culture/kheh-lang-not-hakka-name.md` | 公開版 |
+| 57 | LaMDA 意識爭議與圖靈測試的邊界 | `notes/ai-tools/lamda-consciousness-turing-test.md` | 公開版 |
+| 58 | Gemini Notebook（原 NotebookLM）與來源錨定方法 | `notes/ai-tools/gemini-notebook-source-anchored-rag.md` | 公開版 |
+| 59 | 《The A.I. Dilemma》論述與證據分級 | `notes/ai-tools/ai-dilemma-discourse-critique.md` | 公開版 |
+| 60 | 從梯度下降到 minGPT：讀原始碼學 Transformer | `notes/ai-tools/gradient-descent-to-mingpt.md` | 公開版 |
+| 61 | 蘇格拉底式 AI 家教：從 GPT-4o 示範到家教協定 | `notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md` | 公開版 |
+| 62 | OpenAI 與 Johansson 聲音爭議：同意、相似與聲音權利 | `notes/ai-tools/johansson-voice-dispute.md` | 公開版 |
+| 63 | 程式當外文學：程世嘉選系論述與反例 | `notes/ai-tools/programming-as-foreign-language.md` | 公開版 |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 

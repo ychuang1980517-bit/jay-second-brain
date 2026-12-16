@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.7.0 — 2026-12-16
+
+- AI 與工具批次 1 七頁入 `notes/ai-tools/`（LaMDA 意識與圖靈測試、Gemini Notebook 來源錨定、The A.I. Dilemma 論述分級、梯度下降到 minGPT、蘇格拉底式 AI 家教、Johansson 聲音爭議、程式當外文學），index 第 57–63 項。逐件 AI 團隊顧問查證、公開原文定稿、顧問知識入附錄；publish_gate 兩關完成，第二關 P0 全修（缺席推論改查核範圍表述、預測判定三態、數字核對原文、內部工作紀錄移除），修訂稿 grep 私人 pattern 零命中。軟體現況頁設 stale_after（2027-03-16 至 2027-12-16），由健檢列管複查。
+- `index.md` 版本升 v2.7.0，與本檔一致。
+
 ## v2.6.0 — 2026-12-16
 
 - PR #10 merge：台灣文化批次 4 十篇入 `notes/taiwan-culture/`（普通話語言政策、三月八日援軍、母語權利、台灣棒球原住民、吳聰敏經濟四百年、古地名地圖、三月大屠殺口述、吳聰敏課程頻道、國籍命令平埔、客人不是客家人），index 第 47–56 項。照 v2.4.1：sources 物件格式、四類 categories、留言遮名、出處與回訪 10/10，publish_gate 第一關 grep 私人 pattern 零命中；首審事實三項與來源標準修正後再審 merge。已知 P2：古地名地圖公開機構來源待補、棒球篇主題互連待補。
