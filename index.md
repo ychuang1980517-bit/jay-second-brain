@@ -1,7 +1,7 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.10.0（2026-12-19 台灣文化批次1–4 十一篇新增入庫（PR #89–#92 交叉簽 L1）＋鐵道部地名頁更正；84 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 83 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
-> 本 repo 為公開可讀的 draft 知識庫：84 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
+> 版本：v2.11.0（2026-12-19 Kerr《被出賣的台灣》查核筆記單篇入庫（PR #93 修正後交叉簽 L1）；85 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 84 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 本 repo 為公開可讀的 draft 知識庫：85 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
 
@@ -108,6 +108,7 @@
 | 82 | 台灣歷史經典書單索引與史料批判分層 | `notes/taiwan-culture/taiwan-history-reading-list-index.md` | 公開 draft（L1 待簽核，draft） |
 | 83 | 十三本台灣歷史漫畫書單索引與史實分層 | `notes/taiwan-culture/taiwan-history-comics-index.md` | 公開 draft（L1 待簽核，draft） |
 | 84 | 臺灣首學爭議——1636 新港社學校、蕭壠神學院與新港文書 | `notes/taiwan-culture/taiwan-first-school-sinkan.md` | 公開 draft（L1 待簽核，draft） |
+| 85 | 《被出賣的台灣》查核筆記——Kerr 親歷、主張與 FRUS 互證分層 | `notes/taiwan-culture/formosa-betrayed-kerr.md` | 公開 draft（L1 待簽核，draft） |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
