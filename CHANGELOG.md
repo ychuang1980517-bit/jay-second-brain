@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.10.0 — 2026-12-19
+
+- 台灣文化批次1–4 入庫（PR #89–#92，阿文交叉簽 L1 入庫、squash merge）：新增 11 篇——清代漢人移墾與遺傳祖源爭議、轉型正義案件辨識與平復制度、1980 年代台灣日常、木下諄一〈烤玉米〉與台語學習、吳聰敏《台灣經濟四百年》課程索引、原住民族傳統姓名並列登記制度、皇民化戲曲管制與戰後剖童傳說分層、台灣史前南島文化與出台灣模型證據分層、台灣歷史經典書單索引、十三本台灣歷史漫畫書單索引、臺灣首學爭議；index 新增第 74–84 項，全庫 73 頁→84 頁。
+- 既有頁更正（PR #92）：`notes/taiwan-culture/place-name-changes-1920.md`（index 第 64 項）鐵道部地名更正他里霧→斗南、蕃仔田→番子田，此篇為既有頁修訂、不計新增頁數。
+- 新增 11 篇皆 L1×FU、status draft、publishable false、signoff pending cross-sign，交叉簽 L1 入庫不等於人工簽核晉升 L2／publishable；已知缺口照各篇附錄列明。Kerr《被出賣的台灣》單篇（PR #93）暫不 merge，未入 index／本版計數，待 independent 標記修正與公開邊界確認。
+
 ## v2.9.1 — 2026-12-18
 
 - 更新 `guides/ai-github-handbook.md`：併入 2026-12-16～17 實作經驗——第四步 CI 硬擋／警告兩級與私人 pattern 不入公開腳本；第五步 CI 先於 ruleset 的順序、無 bypass 與 approvals 0 的前提；第六步設定開啟不等於攔截證據、git 歷史與 metadata 也是公開面、recovery codes 存放原則；第七步逐版打 tag；新增第九步稽核留痕與 SYNC 全掃、第十步工具邊界與 429 退避；QUEST 對照表與 claim 對照同步（自家實作標 F3 個案）。手冊維持 L1 draft、publishable false，待維護者人工簽核。
