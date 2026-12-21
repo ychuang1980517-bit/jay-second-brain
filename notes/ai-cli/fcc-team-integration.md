@@ -29,39 +29,67 @@ sources:
     type: article
     accessed: 2026-12-17
     independent: true
+  - url: https://modelcontextprotocol.io/specification/2025-06-18/basic/transports
+    title: Model Context Protocol Specification 2025-06-18 — Transports（Streamable HTTP 安全警告）
+    type: article
+    accessed: 2026-12-21
+    independent: true
+  - url: https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html
+    title: OWASP MCP Security Cheat Sheet
+    type: article
+    accessed: 2026-12-21
+    independent: true
+  - url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-278a
+    title: NSA and CISA — Top Ten Cybersecurity Misconfigurations（AA23-278a）
+    type: article
+    accessed: 2026-12-21
+    independent: true
+  - url: https://cas8.docs.cisecurity.org/en/latest/source/Controls4/
+    title: CIS Control 4 — Secure Configuration of Enterprise Assets and Software
+    type: article
+    accessed: 2026-12-21
+    independent: true
+  - url: https://devguide.owasp.org/en/04-design/02-web-app-checklist/06-digital-identity/
+    title: OWASP Developer Guide — Implement Digital Identity（與 OWASP cheat sheet 同機構）
+    type: article
+    accessed: 2026-12-21
+    independent: false
+  - url: https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html
+    title: OWASP Key Management Cheat Sheet（同機構）
+    type: article
+    accessed: 2026-12-21
+    independent: false
+  - url: https://www.cisa.gov/resources-tools/resources/information-technology-it-sector-specific-goals-ssgs
+    title: CISA Information Technology Sector-Specific Goals（與 CISA 公告同機構）
+    type: article
+    accessed: 2026-12-21
+    independent: false
 status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F3
+  fact_level: FU
   publishable: false
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-21
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
-  at: 2026-12-17
+  by: 阿文（2026-12-21 安全警告通用原則補第二機構查核）；人工簽核待使用者
+  at: 2026-12-21
+  signoff: pending cross-sign（未簽核，待維護者人工簽核）
 ---
 
 # FCC 免費 AI-CLI 團隊整合 — 紙上評估與安全警告（draft）
 
 > ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
-> **狀態說明**：本頁維持 `draft`。理由有二：一、本頁整合架構屬紙上評估——四套工具的定位與埠號查過官方文件，但推薦架構（FCC 唯一入口＋上游池＋CC-SWITCH 備援）未經完整實裝驗證，不得當已驗證的部署指南；二、FCC 安全設定（見下節）完成並複核前，不應照「常駐」建議部署。四套工具各自定位為單一發布者來源，主文標 F3（單機構，嚴門降級）；行銷數字與顧問分歧在附錄標 F3／FU。本頁 L1 draft、publishable false。
+> **狀態說明**：本頁維持 `draft`。理由有二：一、本頁整合架構屬紙上評估——四套工具的定位與埠號查過官方文件，但推薦架構（FCC 唯一入口＋上游池＋CC-SWITCH 備援）未經完整實裝驗證，不得當已驗證的部署指南；二、FCC 安全設定（見下節）完成並複核前，不應照「常駐」建議部署。四套工具各自定位為單一發布者來源，主文標 F3（單機構，嚴門降級）；行銷數字與顧問分歧在附錄標 F3／FU。安全警告的通用原則已補第二機構佐證（F2），工具特定現況仍 FU，兩者等級不互相轉嫁。本頁 L1 draft、publishable false。
 
-## ⚠️ 安全警告（先讀，2026-12-09 原始碼核對）
+## ⚠️ 安全警告（先讀）
 
-2026-12-09 經原始碼核對，當時版本 FCC 預設值有暴露風險：預設 `HOST=0.0.0.0`（監聽所有網路介面）、預設驗證關閉（Require API Authentication 未開啟）、預設 token 為公開值。三者疊加時，服務經區網／VPN 網段可被無認證讀取（例如模型清單端點）。不要把「用戶端連 127.0.0.1」誤讀為「伺服器只聽本機」——連線位址與監聽範圍是兩回事[F1：原始碼核對紀錄]。
+通用原則（兩家以上機構文件支持，F2）：本地代理／閘道服務只供本機使用時，應只聽本機迴路、勿綁所有網路介面、勿暴露區網或公網[S6][S7]；非公開資源應要求認證[S6][S7]；預設憑證須更換或停用並改用強隨機值[S8][S9]；常駐部署前先把預設組態改為安全組態，升級後複查、防組態退化[S8][S9]。自訂秘密勿寫入公開筆記或 repo[F3：OWASP 與 CISA 旁證，見附錄]。用戶端連本機位址，不等於伺服器只聽本機——連線位址與監聽範圍是兩回事。
 
-啟用／常駐前必須完成：
-
-1. 在管理介面把 Server Host 改成 `127.0.0.1`，只聽本機迴路。
-2. 開啟 Require API Authentication。
-3. 把預設 token 換成自訂強隨機值（不要沿用公開預設，不要把新 token 寫進公開筆記或 repo）。
-4. 重啟 `fcc-server`，從另一台同網段裝置驗證：未帶憑證應被拒，本機用戶端應正常。
-5. 每次升級後複查三項，預設值可能被新版重置。
-
-2026-12-17 搜尋上游 README 顯示，新版文件宣稱預設已改為 `HOST=127.0.0.1`、萬用監聽需驗證且拒絕預設 token[F3：搜尋摘要，未開原文逐字核對、未確認本機安裝版本]。在確認實際安裝版本與設定前，警告不撤銷——見附錄未裁決。
+本工具特定狀態（F3／FU）：歷史時點查核曾發現預設狀態有暴露風險，屬單一紀錄、時點主張[F3]；目前安裝版本、設定現況與上游是否已改善，未複核[FU]。複核完成前，警告不撤銷，不宣稱已修、不宣稱安全；未完成安全組態前不要常駐、不要對區網暴露。啟用／常駐前必須完成：只聽本機、啟用認證、更換預設憑證為自訂強隨機值、重啟後從另一台同網段裝置驗證未帶憑證被拒且本機用戶端正常[F3：操作建議]、每次升級後複查。
 
 ## 背景：四套工具在搶同一件事
 
@@ -100,10 +128,17 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| FCC 當時版本預設 HOST=0.0.0.0、驗證關閉、預設 token 公開（2026-12-09 原始碼核對） | S1（S2 為同一專案 PyPI 頁，independent: false） | F3（單源＋版本時點，現況未複核） |
-| 四套工具定位與埠號 8082／3425／8317／15721 | S1、S3、S4、S5 各官方 repo | F2 |
-| 推薦三層架構（FCC 唯一入口＋上游池＋CC-SWITCH 直接模式） | 編譯評估，無實裝紀錄 | F3（紙上評估） |
-| 供應商數／免費 token 等行銷數字 | S1 README 自述 | F3（廠商自述，不入主文作事實） |
+| 本工具歷史時點預設狀態有暴露風險 | S1 單一查核紀錄 | F3 |
+| 目前安裝版本、設定現況與上游是否已改善 | 未複核 | FU |
+| 本地服務只供本機時應只聽本機迴路、勿暴露區網／公網 | S6 MCP 規格、S7 OWASP（S7 引用 S6，附保留） | F2 |
+| 非公開資源應要求認證 | S6、S7（S10 旁證） | F2 |
+| 預設憑證須更換或停用、改強隨機值 | S8 NSA＋CISA、S9 CIS（S10 旁證） | F2 |
+| 常駐前改安全組態、升級後複查防退化 | S8、S9 | F2 |
+| 自訂秘密勿寫入公開筆記／repo | S11 OWASP、S12 CISA（同機構第二頁，機械檢查不計） | F3 |
+| 重啟後跨裝置驗證未帶憑證被拒 | 操作建議 | F3 |
+| 四套工具定位與本地連線細節（逐項） | S1、S3、S4、S5 各官方 repo（各單一發布者） | F3 |
+| 推薦三層架構（FCC 唯一入口＋上游池＋CC-SWITCH 直接模式） | 編譯評估，無實裝紀錄 | F3 |
+| 供應商數／免費 token 等行銷數字 | S1 README 自述 | F3 |
 
 目的：行銷宣稱、顧問分歧與未實裝事項放這裡，不冒充主文事實。
 
@@ -117,6 +152,7 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 - 2026-12-08：查四套官方 README／PyPI，五家 AI 顧問交叉檢查後回原始來源核對埠號；顧問分歧（埠號、是否代理、fork 歸屬、供應商數）已逐項裁決，埠號結論入主文。
 - 2026-12-09：原始碼核對 FCC 安全預設值（HOST、驗證、token），警告入主文。
 - 2026-12-17：搜尋上游現況，發現新版文件宣稱安全預設已改善，未開原文、未核本機版本，列 FU。
+- 2026-12-21：安全警告通用原則補第二機構（MCP 規格、OWASP、NSA＋CISA、CIS），四項原則 F2；工具特定歷史主張維持 F3、現況維持 FU，通用原則等級不轉嫁工具狀態。原 claim 表四套定位 F2 為複合列各子主張各單源，拆降逐項 F3；frontmatter fact_level 依最弱主張改 FU。
 
 ### 未裁決清單（FU）
 
