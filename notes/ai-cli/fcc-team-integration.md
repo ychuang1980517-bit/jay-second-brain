@@ -76,7 +76,7 @@ updated: 2026-12-21
 reviewed:
   by: 阿文（2026-12-21 安全警告通用原則補第二機構查核）；人工簽核待使用者
   at: 2026-12-21
-  signoff: pending cross-sign（未簽核，待維護者人工簽核）
+  signoff: pending cross-sign（麻糬 2026-12-21 交叉審核通過 L1 層級，保留意見已補；人工簽核待維護者）
 ---
 
 # FCC 免費 AI-CLI 團隊整合 — 紙上評估與安全警告（draft）
@@ -121,6 +121,13 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 - CC-SWITCH：https://github.com/farion1231/cc-switch
 - magpie：https://github.com/yetone/magpie
 - EasyCLIProxyAPI：https://github.com/router-for-me/EasyCLIProxyAPI
+- MCP 規格 Transports（S6）：https://modelcontextprotocol.io/specification/2025-06-18/basic/transports
+- OWASP MCP Security Cheat Sheet（S7）：https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html
+- NSA＋CISA AA23-278a（S8）：https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-278a
+- CIS Control 4（S9）：https://cas8.docs.cisecurity.org/en/latest/source/Controls4/
+- OWASP Developer Guide 數位身分（S10，同機構旁證）：https://devguide.owasp.org/en/04-design/02-web-app-checklist/06-digital-identity/
+- OWASP Key Management Cheat Sheet（S11，同機構）：https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html
+- CISA IT Sector-Specific Goals（S12，同機構）：https://www.cisa.gov/resources-tools/resources/information-technology-it-sector-specific-goals-ssgs
 
 ## 附錄：查證紀錄、矛盾與未裁決
 
@@ -128,10 +135,10 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| 本工具歷史時點預設狀態有暴露風險 | S1 單一查核紀錄 | F3 |
+| 本工具歷史時點預設狀態有暴露風險 | 附錄 2026-12-09 原始碼核對紀錄（單一查核紀錄，非 S1 現行 repo 支持） | F3 |
 | 目前安裝版本、設定現況與上游是否已改善 | 未複核 | FU |
 | 本地服務只供本機時應只聽本機迴路、勿暴露區網／公網 | S6 MCP 規格、S7 OWASP（S7 引用 S6，附保留） | F2 |
-| 非公開資源應要求認證 | S6、S7（S10 旁證） | F2 |
+| 非公開資源應要求認證 | S6、S7（S7 引用 S6，附保留；S10 旁證） | F2 |
 | 預設憑證須更換或停用、改強隨機值 | S8 NSA＋CISA、S9 CIS（S10 旁證） | F2 |
 | 常駐前改安全組態、升級後複查防退化 | S8、S9 | F2 |
 | 自訂秘密勿寫入公開筆記／repo | S11 OWASP、S12 CISA（同機構第二頁，機械檢查不計） | F3 |

@@ -55,23 +55,28 @@ sources:
     accessed: 2026-12-21
     independent: false
   - url: https://serverdex.io/server/app-desktopcommander-remote-desktop-commander
-    title: Remote Desktop Commander 第三方即時檢查（Serverdex，2026-12-20 檢查）
+    title: Remote Desktop Commander 第三方即時檢查（Serverdex，2026-12-20 檢查；彙編／目錄型，旁證，不計獨立）
     type: article
     accessed: 2026-12-21
-    independent: true
+    independent: false
+  - url: https://github.com/desktop-commander/remote-desktop-commander
+    title: Remote Desktop Commander 官方 repo／README（Streamable HTTP、OAuth 2.0、託管實作非開源；與 S1 同產品團隊，不另計獨立）
+    type: article
+    accessed: 2026-12-21
+    independent: false
 status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: FU
   publishable: false
 created: 2026-12-08
 updated: 2026-12-21
 reviewed:
   by: 阿文（2026-12-17 編譯查核；2026-12-21 開原文補第二機構查核）；人工簽核待使用者
   at: 2026-12-21
-  signoff: pending cross-sign（未簽核，待維護者人工簽核）
+  signoff: pending cross-sign（麻糬 2026-12-21 退回小修，修正後待複審；人工簽核待維護者）
 ---
 
 # Desktop Commander + MCP 讓 AI 存取本機 — 編譯版
@@ -129,7 +134,8 @@ MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources
 - The Register 報導（旁證）：https://tollbit.theregister.com/ai-ml/2026/05/20/bye-bye-gemini-cli-google-nudges-devs-toward-antigravity/5243605
 - MCP 規格 Transports：https://modelcontextprotocol.io/specification/2025-06-18/basic/transports
 - MCP 架構文件：https://modelcontextprotocol.io/docs/draft/learn/architecture
-- Remote 版第三方即時檢查：https://serverdex.io/server/app-desktopcommander-remote-desktop-commander
+- Remote 版官方 repo／README：https://github.com/desktop-commander/remote-desktop-commander
+- Remote 版第三方即時檢查（彙編旁證）：https://serverdex.io/server/app-desktopcommander-remote-desktop-commander
 
 ## 附錄：來源查證摘要、矛盾與未裁決
 
@@ -138,7 +144,11 @@ MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
 | Desktop Commander 為 MIT 開源 MCP server、可讀寫檔案與執行終端指令 | S1、S5、S6（三家發布者） | F2 |
-| 本地版 stdio／遠端版 Streamable HTTP 傳輸與資料流向差異 | 本地 S6、S9；遠端 S1、S11（S5 旁證中繼） | F2 |
+| 本地版 stdio 傳輸 | S6、S9 | F2 |
+| 遠端版 Streamable HTTP、OAuth 2.0、託管中繼、託管實作非開源 | S12 官方 README（S11 彙編旁證，不計獨立；S12 與 S1 同產品團隊） | F1 |
+| 「RDC」非官方縮寫、微軟語境指 Remote Desktop Connection | 未登記可開原文核對來源（官方產品名見 S1、S12） | FU |
+| 對照表登入／典型客戶端／資料流向列 | 遠端 S12；本地 S1、S6（本地免登入未逐項原文定位） | FU |
+| Windows 原生與 WSL 路徑／權限／shell 差異、雇主政策阻擋先問 IT | S12 僅支持 Windows 為支援平台；WSL 差異與雇主政策段為通用原則，未登記原文、未實測 | FU |
 | MCP 協定定義（tools／resources／prompts、兩種傳輸） | S9、S10（同發布者，規格原文） | F1 |
 | Gemini CLI 免費個人服務 2026-06-18 停止、由 Antigravity CLI 接替 | S7 Google 公告原文（S8 旁證，不計獨立證據） | F1 |
 | 能做：讀／寫／搜尋、diff 編輯、長駐程序、部分 Office／PDF | S1、S5、S6（三家發布者） | F2 |
@@ -156,14 +166,15 @@ MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources
 
 - 產品定義與功能表原標 F3，實為引證不足而非證據不足：S5 第三方評測原文即支持定義與功能，先前 claim 表未引；另補 S6 沙箱實測（2026-12-16 測 0.3.6，25 工具）後升 F2。
 - Gemini CLI 退場改單一權威裁決：Google 公告（S7）是一手證據，F1；The Register（S8）關鍵句引述同一公告，只作旁證，不湊第二家升 F2。原 claim 表引 S4 不支持退場主張、公告未登記，本次補登記 S7 並修正引證；S4 與 S7 同 Google 發布，S4 改 independent: false。
-- 矛盾一（版本釘點）：S5 釘 0.3.4（2026-12-01 再驗證）、S6 測 0.3.6（2026-12-16），工具數同為 25；定義與功能主張兩版一致，安全預設主張仍以 S5 釘版為準，新版預設值未複驗，不宣稱已修。
+- 矛盾一（版本釘點）：S5 釘 0.3.4（2026-12-01 再驗證）、S6 測 0.3.6（2026-12-16），工具數同為 25；定義與功能主張兩版一致，安全預設值仍以 S5 釘版為準，新版預設值未複驗，不宣稱已修。
 - 矛盾二（Remote 開源口徑）：第三方目錄頁標 Remote repo 為 MIT 開源，其引述的 README 明言 repo 只放 manifest、文件與 issue，託管實作不開源；正文「託管實作專有，文件與 issue 公開」維持。
 - MCP 規格引用釘 2025-06-18 版傳輸章節；規格後續修訂未逐版核對。
+- 交叉審核小修（2026-12-21 麻糬退回、阿文修正待複審）：S11 Serverdex 為彙編／目錄型來源，`independent` 改 false 旁證；補登記 S12 Remote 官方 repo／README 原文（2026-12-21 開原文核對 Streamable HTTP、OAuth 2.0、託管實作非開源），與 S1 同產品團隊不另計獨立，傳輸列拆本地／遠端分別判級；獨立發布者重算為 6 家。未入表主張（RDC、對照表登入／客戶端列、Windows／WSL 段）補入 claim 表標 FU，`fact_level` 依最弱主張 F2 改 FU，維持 L1 draft、publishable false。
 
 ### 未裁決清單（FU）
 
 - FU：Desktop Commander 目前最新版號未逐項核對（第三方 2026-12-16 實測 0.3.6、2026-12-01 評測釘 0.3.4），安裝時以官方 repo 為準；0.3.6 的安全預設值（allowedDirectories 空陣列）未複驗。
-- FU：正文尚有未入 claim 表主張（RDC 非官方縮寫、對照表登入／客戶端列、Windows／WSL 段），claim 覆蓋未滿，升 L2 前須逐條補列或刪減。
+- FU：RDC 非官方縮寫、對照表登入／客戶端列、Windows／WSL 段已補入 claim 表標 FU（見上），claim 覆蓋形式補齊但證據未補；升 L2 前須逐條補原文證據或刪減，`fact_level` 在此之前維持 FU。
 - FU：Remote 版中繼的資料保留政策未獨立驗證，只引官方說明。
 - FU：WSL 設定 workaround 來自社群 issue，未實測。
 - FU：各 AI 產品額度／定價數字全數移出主文（變動快、單位不可比），需要時查官方定價頁。

@@ -70,10 +70,20 @@ sources:
     accessed: 2026-12-21
     independent: false
   - url: https://github.com/Randy-C-X/allanyiin_skills
-    title: Randy-C-X/allanyiin_skills（追蹤 allanyiin npm skill 的集中 repo；未核對三技能原文）
+    title: Randy-C-X/allanyiin_skills（追蹤 allanyiin npm skill 的集中 repo；未核對三技能原文；追蹤／彙編型，旁證，不計獨立）
     type: article
     accessed: 2026-12-21
-    independent: true
+    independent: false
+  - url: https://blog.modelcontextprotocol.io/posts/2026-07-28/
+    title: MCP 官方部落格：The 2026-07-28 Specification（stateless core；roots／sampling／logging deprecated，SEP-2577；與 S6 同發布者，不另計獨立）
+    type: article
+    accessed: 2026-12-21
+    independent: false
+  - url: https://modelcontextprotocol.io/docs/draft/learn/architecture
+    title: MCP 官方架構文件（statelessness 與 deprecated 替代做法；與 S6 同發布者，不另計獨立）
+    type: article
+    accessed: 2026-12-21
+    independent: false
 status: draft
 stale_after: 2027-01-21
 lang: zh-TW
@@ -86,7 +96,7 @@ updated: 2026-12-21
 reviewed:
   by: 阿文（2026-12-21 逐項現況查核，開官方文件與第二機構原文）；人工簽核待使用者
   at: 2026-12-21
-  signoff: pending cross-sign（未簽核，待維護者人工簽核）
+  signoff: pending cross-sign（麻糬 2026-12-21 退回小修，修正後待複審；人工簽核待維護者）
 ---
 
 # MCP、Skill 與工具討論摘要 — 方法萃取（2026-12-12 快照，draft）
@@ -97,7 +107,7 @@ reviewed:
 
 ## 背景
 
-MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具與資料：server 暴露 tools／resources／prompts，host 為每個 server 建立一個 client 與之對話，傳輸分本機 stdio 與遠端 Streamable HTTP。現行規格（2026-07-28 revision 起，2026-12-21 查核 latest 規格頁）為 stateless 架構：每領 request 自帶 protocol version 與 capabilities，不再有 protocol-level session；roots／sampling／logging 已 deprecated，新實作不應再依賴[F2]。Skill 則是把可重複工作流程寫成觸發式文件（SKILL.md），讓 agent 在正確時機穩定執行[F2]。兩者一管「能連什麼」、一管「何時怎麼做」，本頁萃取的是同時經營兩者的方法；方法主張屬 F3（見附錄 claim 對帳），不作事實定論。
+MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具與資料：server 暴露 tools／resources／prompts，host 為每個 server 建立一個 client 與之對話，傳輸分本機 stdio 與遠端 Streamable HTTP。現行規格（2026-07-28 revision 起，2026-12-21 查核 latest 規格頁）為 stateless 架構：每領 request 自帶 protocol version 與 capabilities，不再有 protocol-level session；roots／sampling／logging 已 deprecated，新實作不應再依賴[F1：MCP 官方規格／部落格原文，見附錄拆列]。Skill 則是把可重複工作流程寫成觸發式文件（SKILL.md），讓 agent 在正確時機穩定執行[F2]。兩者一管「能連什麼」、一管「何時怎麼做」，本頁萃取的是同時經營兩者的方法；方法主張屬 F3（見附錄 claim 對帳），不作事實定論。
 
 ## 萃取知識（方法層，可重用）
 
@@ -134,7 +144,7 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - SkillOps 原始 repo：https://github.com/AllanYiin/skills/tree/main/skills/ （2026-12-17 與 2026-12-21 查核均 404，連結失效；另有追蹤型 repo https://github.com/Randy-C-X/allanyiin_skills，未核對三技能原文，不作證據。缺口見 [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]）
 - herdr 官方 repo：https://github.com/herdrdev/herdr （coding agent 的 terminal runtime／multiplexer，詳見 [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]）
 - FCC 官方 repo：https://github.com/Alishahryar1/free-claude-code （多 harness／多 provider 模型供給層；免費額度由各 provider 控制、變動快，不寫死數字，詳見 [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]）
-- MCP 規格：https://modelcontextprotocol.io/specification/latest ；OWASP MCP Security Cheat Sheet：https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html
+- MCP 規格：https://modelcontextprotocol.io/specification/latest ；MCP 官方部落格 2026-07-28 規格發布：https://blog.modelcontextprotocol.io/posts/2026-07-28/ ；MCP 官方架構文件：https://modelcontextprotocol.io/docs/draft/learn/architecture ；OWASP MCP Security Cheat Sheet：https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html
 - Agent Skills 規格：https://agentskills.io/specification ；VS Code Agent Skills reference：https://code.visualstudio.com/docs/agents/reference/agent-skills-reference
 
 ## 附錄：查證紀錄、矛盾與未裁決
@@ -143,7 +153,9 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| MCP server 暴露 tools／resources／prompts、host／client／server、stdio 與 Streamable HTTP、stateless（2026-07-28 起） | S6 MCP 規格、S7 OWASP、S11 Microsoft（同機構旁證） | F2 |
+| MCP server 暴露 tools／resources／prompts、host／client／server、stdio 與 Streamable HTTP | S6 MCP 規格、S7 OWASP | F2 |
+| stateless 架構（2026-07-28 起，每 request 自帶 protocol version 與 capabilities、無 protocol-level session） | S15 MCP 官方部落格、S16 MCP 官方架構文件（同發布者，規格原文定位） | F1 |
+| roots／sampling／logging deprecated（SEP-2577，新實作不應採用） | S15、S16（同發布者，規格原文定位） | F1 |
 | Skill 為 SKILL.md 目錄、description 講 what＋when 並作觸發、progressive disclosure | S8 Agent Skills 規格、S9 Microsoft VS Code、S10 Anthropic（同源旁證） | F2 |
 | description 尾加 Do-not-use；第三方 skill 輕量改寫；promise／security 兩道稽核 | 本頁方法萃取（S10 支持 audit 前提） | F3 |
 | skill 生命週期 creator／evolution／optimizer 分工 | S2 已失效（404）；S14 僅證明追蹤 repo 存在；S5 支持 held-out gate 方法 | F3 |
@@ -167,6 +179,7 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - SkillOps：原始連結 2026-12-17、2026-12-21 兩次查核均 404（F4）；追蹤型 repo 存在但未核對三技能原文，分工維持 F3，不以追蹤 repo 替代原始證據。
 - 快照層：2026-12-12 完成事項類型（盤點方法、六 repo 五 skill 研究、一批 skill 上架過稽核、遠端與擷取試驗結論）與未完事項型態標 F4 移附錄追溯；方法可重用、快照不可引用。
 - SkillOpt 效能數字為作者團隊自評（單一機構），無獨立複現查核，不入主文；僅引 held-out gate 方法。
+- 交叉審核小修（2026-12-21 麻糬退回、阿文修正待複審）：附錄平台口徑段舊文修正（S2 AllanYiin 404 改 false），與 frontmatter 一致；S14 追蹤型 repo `independent` 改 false 旁證，獨立發布者重算為 8 家；MCP 複合列拆列，stateless 與 deprecated 子主張補登記 S15 官方部落格與 S16 官方架構文件原文定位（2026-12-21 開原文核對），S7／S11 不再支撐該兩子主張，兩子主張標 F1。維持 L1 draft、publishable false、`fact_level` F3。
 
 ### 未裁決清單（FU）
 
@@ -175,7 +188,7 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - FU：擷取原則的 robots／網站條款面未查；本頁僅述授權原則，不作合法性結論。
 - FU：本頁升 active 條件未定：方法主張 F3 屬規範性內容，是否改寫為純方法頁並接受 F3 上限、或逐項補實證，待人工簽核時決定。
 
-- 平台口徑（2026-12-17 裁決）：github.com 為平台網域、不算機構；independent 依發布者判定——S1 wonderwhy-er、S2 AllanYiin、S3 herdrdev、S4 Alishahryar1 為不同發布者，可各自 independent: true；同一發布者多 repo 不獨立。
+- 平台口徑（2026-12-17 裁決，2026-12-21 交叉審核小修同步）：github.com 為平台網域、不算機構；independent 依發布者判定——S1 wonderwhy-er、S3 herdrdev、S4 Alishahryar1 為不同發布者，可各自 independent: true；S2 AllanYiin 原連結 2026-12-21 查核 404，`independent: false`，僅供追溯；S14 Randy-C-X 為追蹤／彙編型 repo，未核對三技能原文，`independent: false` 旁證；S15／S16 與 S6 同為 MCP 官方發布者，不另計獨立。同一發布者多 repo 不獨立。
 
 ## 相關筆記
 
