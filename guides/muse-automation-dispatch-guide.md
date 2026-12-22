@@ -22,7 +22,7 @@ sources:
   - title: "S4 本 repo PR #102（補欄位批次：Copilot 路線開 PR、交叉審核通過後 gh 路線留言與 squash merge 實測）"
     url: "https://github.com/ychuang1980517-bit/jay-second-brain/pull/102"
     accessed: 2026-12-22
-    type: record
+    type: article
     independent: false
 reviewed:
   by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新，待交叉查核與人工簽核）
