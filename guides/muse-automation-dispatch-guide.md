@@ -19,8 +19,13 @@ sources:
     accessed: 2026-12-21
     type: article
     independent: true
+  - title: "S4 本 repo PR #102（補欄位批次：Copilot 路線開 PR、交叉審核通過後 gh 路線留言與 squash merge 實測）"
+    url: "https://github.com/ychuang1980517-bit/jay-second-brain/pull/102"
+    accessed: 2026-12-22
+    type: record
+    independent: false
 reviewed:
-  by: 編譯者自驗（2026-12-21 實測紀錄彙整，待交叉查核與人工簽核）
+  by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新，待交叉查核與人工簽核）
   at: 2026-12-21
   signoff: pending
 status: draft
@@ -31,10 +36,10 @@ quality:
   fact_level: F3
   publishable: false
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
-本文記錄 2026-12-21 一天內完成的實作：讓雲端 Muse 從「事事自己做、事事花自己額度」變成總指揮，把粗工派給免費 API worker 與四隻 AI CLI，自己只做派工與驗收。所有數字都是當日實測，證據等級標明**已實測**（親手跑過）、**已查證**（開官方文件確認）、**未證實**（查不到或未量測）。工具與免費額度變化很快，本文 stale_after 設一個月，過期先重查再引用。
+本文記錄 2026-12-21 一天內完成的實作，2026-12-22 補入 GitHub 寫入 gh 路線定版（第七節）：讓雲端 Muse 從「事事自己做、事事花自己額度」變成總指揮，把粗工派給免費 API worker 與四隻 AI CLI，自己只做派工與驗收。所有數字都是當日實測，證據等級標明**已實測**（親手跑過）、**已查證**（開官方文件確認）、**未證實**（查不到或未量測）。工具與免費額度變化很快，本文 stale_after 設一個月，過期先重查再引用。
 
 ## 一、問題與設計原則
 
@@ -86,16 +91,31 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 
 方法留成雲端自訂 SKILL 而不只是筆記，觸發後自動照規則派工：粗工種類、任務包格式、只餵公開資料、並行上限 2（VM 小）、結果抽查原文才算數、不通的通道不路由、量測秒數／tokens／cost 不誇大省額度。例行交叉查證改走 CLI worker，網頁 AI 團隊只留公開前驗證與重大決策。
 
+**worker／CLI scope 劃界（2026-12-22 補入，PR #98 裁示待補項）**：免費 worker 與 AI CLI 只做粗工初篩、萃取、比對，不替代台灣史條目的五家 AI 定稿，也不替代 publish_gate 第二關三家顧問制。台灣史定稿與公開前驗證的證據標準不因 worker 通道變便宜而降低；worker 結果一律抽查原文才算數。指南／規則類文件本身也受同一治理：須開 PR 經交叉審核留痕才 merge，本指南初版自開自 merge 是規則定版前例外、不是先例。
+
 ## 六、未證實與下一步
 
 - 真實大批任務實際省多少主額度：未量測，等指定第一批（例如某批公開史料萃取／初篩）開工量測。
 - agy 每週額度實際大小、Kiro 50 credits 的體感消耗、Copilot 免費 credits 總量：皆未公開或未量測，靠使用紀錄累積。
 - 排程腳本自呼 API 的全自動迴路（預檢有變化才喚醒 Muse）：設計已定，尚未實作驗證。
 
+## 七、GitHub 寫入路線：gh CLI 定版（2026-12-22 實測）
+
+交叉互審自動化定版後，瓶頸變成 GitHub 寫入本身：連接器寫入的核准政策是逐次新核准（fresh_consent_only），沒有長期 Allow 選項，開分支、留言、merge 每件都跳維護者核准卡，排程半夜跑也會卡住。2026-12-22 實測三條路線後定版如下（證據 S4）：
+
+| 路線 | 結果 | 成本與眉角 |
+|---|---|---|
+| GitHub 連接器寫入 | 逐次跳核准卡，無長期允許 | 讀取免核准、全掃快，讀取繼續用連接器或 gh 皆可 |
+| Copilot CLI 內建 GitHub MCP 逐檔寫入 | 通，免核准卡（PR #102 以此開成） | 逐檔傳全文、模型轉錄會出錯（首推曾漏列、改寫措辭，靠寫入後 diff 逐字對帳抓到修正），約 6 AI credits；shell 內的 gh 未登入、git push 走不了，登入只供內建 MCP |
+| gh CLI＋git（定版） | 通，免核准卡（PR #102 留言與 squash merge 以此完成） | 零 AI credits、push 只傳 diff、不經模型轉手不會轉錄出錯、腳本與排程可直接呼叫 |
+
+定版做法：gh 以 device flow 登入專用帳號（核准一次，含 sudo 信箱驗證），憑證存隔離 HOME、權限收緊（chmod 600）；寫入指令一律帶隔離 HOME 前綴執行 `gh` 與 `git`（git credential 由 gh 設定）。權限範圍為 gist／read:org／repo，沒有 workflow scope——推 `.github/workflows` 檔會被擋，遇到停下回報，另加 scope 或改私人瀏覽器處理，不繞過。Copilot MCP 路線退為 gh 失效時備援，使用時必須做寫入後 diff 逐字對帳。排程（每日 SYNC、每日補欄位批次、看板派工檢查）已同步改此路線，半夜跑不再卡核准卡；維護者只從儀表板抽查。
+
 ## 出處與回訪
 
 - S1、S2：OpenAI 官方 Help Center，Codex 額度口徑以此為準，引用前重查更新日期。
 - S3：Pi 官方 providers 文件，key 存放方式以此為準。
+- S4：本 repo PR #102，gh 路線與 Copilot 備援路線的實測證據（自有紀錄，independent false）。
 - 其餘數字為 2026-12-21 編譯者實測紀錄（合成萃取題：埋入 1911-05-03 與 1911-05-04 日期矛盾，測 worker 能否正確輸出 JSON 並抓出矛盾），屬單一來源實測，F3 等級；工具版本 agy 1.6.1、Kiro CLI 3.13.0、Copilot CLI 1.0.129、Muse 0.164.0-alpha.9、OpenCode 2.6.6。
 
 ## 附錄：查證紀錄與矛盾
@@ -108,7 +128,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 
 ### claim 對帳表
 
-入表主張全對帳（7/7）：
+入表主張全對帳（11/11）：
 
 | 主張 | 來源 | 等級 |
 |---|---|---|
@@ -119,6 +139,10 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 | 四隻 CLI 實測秒數、credits 與眉角 | 編譯者實測 2026-12-21 | F3 |
 | OpenCode 免費推理在雲端逾時 | 編譯者實測 2026-12-21 | F3 |
 | Gemini CLI 個人免費 OAuth、Qwen OAuth 免費層已結束 | 編譯者查證 2026-12-21 | F3 |
+| GitHub 連接器寫入逐次核准、無長期 Allow | 編譯者查證連接器核准政策 2026-12-22 | F3 |
+| Copilot MCP 逐檔寫入通但轉錄會出錯、約 6 credits | S4 實測 2026-12-22 | F3 |
+| gh 路線留言與 squash merge 免核准卡、零 credits | S4 實測 2026-12-22 | F3 |
+| worker／CLI 只做粗工、不替代五家定稿與 publish_gate 第二關 | 維護者裁示 2026-12-21（PR #98 留痕） | F3 |
 
 ## 相關
 
