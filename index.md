@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.12.0（2026-12-21 SCHEMA 知識結構定版（Issue #96／PR #97）＋ Muse 自動化派工指南入庫（PR #98）；86 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 85 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 版本：v2.12.1（2026-12-22 既有頁修訂批次 PR #99–#107：AI 科技查證修訂、架構更新頭批 3 篇、指南 gh 路線與候選池更新、深查修復；無新增頁，86 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 85 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
 > 本 repo 為公開可讀的 draft 知識庫：86 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
