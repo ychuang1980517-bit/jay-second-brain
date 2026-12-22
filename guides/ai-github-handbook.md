@@ -199,3 +199,4 @@ AI 的 GitHub 連接器能力不等於 GitHub 本身：個案實測連接器不�
 - [[guides/ai-team-free-record]]
 
 - [[guides/muse-automation-dispatch-guide|Muse 自動化派工指南：免費 worker 與 AI CLI 團隊實作紀錄]]
+- [[notes/ai-tools/github-collaboration-practice-record|兩個公開 repo 的 GitHub 安全與協作設定：一次實作紀錄]]
