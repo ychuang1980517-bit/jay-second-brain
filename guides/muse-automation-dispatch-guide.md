@@ -24,9 +24,14 @@ sources:
     accessed: 2026-12-22
     type: article
     independent: false
+  - title: "S5 本 repo PR #98（Muse 自動化派工指南入庫與 worker scope 劃界裁示留痕）"
+    url: "https://github.com/ychuang1980517-bit/jay-second-brain/pull/98"
+    accessed: 2026-12-22
+    type: article
+    independent: false
 reviewed:
   by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新，待交叉查核與人工簽核）
-  at: 2026-12-21
+  at: 2026-12-22
   signoff: pending
 status: draft
 stale_after: 2027-01-21
@@ -109,13 +114,14 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 | Copilot CLI 內建 GitHub MCP 逐檔寫入 | 通，免核准卡（PR #102 以此開成） | 逐檔傳全文、模型轉錄會出錯（首推曾漏列、改寫措辭，靠寫入後 diff 逐字對帳抓到修正），約 6 AI credits；shell 內的 gh 未登入、git push 走不了，登入只供內建 MCP |
 | gh CLI＋git（定版） | 通，免核准卡（PR #102 留言與 squash merge 以此完成） | 零 AI credits、push 只傳 diff、不經模型轉手不會轉錄出錯、腳本與排程可直接呼叫 |
 
-定版做法：gh 以 device flow 登入專用帳號（核准一次，含 sudo 信箱驗證），憑證存隔離 HOME、權限收緊（chmod 600）；寫入指令一律帶隔離 HOME 前綴執行 `gh` 與 `git`（git credential 由 gh 設定）。權限範圍為 gist／read:org／repo，沒有 workflow scope——推 `.github/workflows` 檔會被擋，遇到停下回報，另加 scope 或改私人瀏覽器處理，不繞過。Copilot MCP 路線退為 gh 失效時備援，使用時必須做寫入後 diff 逐字對帳。排程（每日 SYNC、每日補欄位批次、看板派工檢查）已同步改此路線，半夜跑不再卡核准卡；維護者只從儀表板抽查。
+定版做法（阿文實例佈建）：gh 以 device flow 登入專用帳號（核准一次），憑證存隔離 HOME、權限收緊（chmod 600）。此佈建僅限阿文實例，憑證不共享；其他實例尚未比照佈建，須逐實例各自佈建、各自登入，不共用憑證；寫入指令一律帶隔離 HOME 前綴執行 `gh` 與 `git`（git credential 由 gh 設定）。權限範圍為 gist／read:org／repo，沒有 workflow scope——推 `.github/workflows` 檔會被擋，遇到停下回報，另加 scope 或改私人瀏覽器處理，不繞過。Copilot MCP 路線退為 gh 失效時備援，使用時必須做寫入後 diff 逐字對帳。阿文排程（每日 SYNC、每日補欄位批次、看板派工檢查）已同步改此路線，待下一次實際排程回合驗證半夜跑不再卡核准卡（本次證據是 PR #102 留言與 merge，不是排程實跑）；維護者只從儀表板抽查。
 
 ## 出處與回訪
 
 - S1、S2：OpenAI 官方 Help Center，Codex 額度口徑以此為準，引用前重查更新日期。
 - S3：Pi 官方 providers 文件，key 存放方式以此為準。
 - S4：本 repo PR #102，gh 路線與 Copilot 備援路線的實測證據（自有紀錄，independent false）。
+- S5：本 repo PR #98，worker／CLI scope 劃界裁示留痕（自有紀錄，independent false）。
 - 其餘數字為 2026-12-21 編譯者實測紀錄（合成萃取題：埋入 1911-05-03 與 1911-05-04 日期矛盾，測 worker 能否正確輸出 JSON 並抓出矛盾），屬單一來源實測，F3 等級；工具版本 agy 1.6.1、Kiro CLI 3.13.0、Copilot CLI 1.0.129、Muse 0.164.0-alpha.9、OpenCode 2.6.6。
 
 ## 附錄：查證紀錄與矛盾
@@ -128,7 +134,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 
 ### claim 對帳表
 
-入表主張全對帳（11/11）：
+入表主張全對帳（12/12）：
 
 | 主張 | 來源 | 等級 |
 |---|---|---|
@@ -139,10 +145,11 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 | 四隻 CLI 實測秒數、credits 與眉角 | 編譯者實測 2026-12-21 | F3 |
 | OpenCode 免費推理在雲端逾時 | 編譯者實測 2026-12-21 | F3 |
 | Gemini CLI 個人免費 OAuth、Qwen OAuth 免費層已結束 | 編譯者查證 2026-12-21 | F3 |
-| GitHub 連接器寫入逐次核准、無長期 Allow | 編譯者查證連接器核准政策 2026-12-22 | F3 |
+| GitHub 連接器寫入逐次核准、無長期 Allow | 編譯者 2026-12-22 實測／查核紀錄 | F3 |
 | Copilot MCP 逐檔寫入通但轉錄會出錯、約 6 credits | S4 實測 2026-12-22 | F3 |
 | gh 路線留言與 squash merge 免核准卡、零 credits | S4 實測 2026-12-22 | F3 |
-| worker／CLI 只做粗工、不替代五家定稿與 publish_gate 第二關 | 維護者裁示 2026-12-21（PR #98 留痕） | F3 |
+| worker／CLI 只做粗工、不替代五家定稿與 publish_gate 第二關 | S5（維護者裁示 2026-12-21，PR #98 留痕） | F3 |
+| 阿文排程已改 gh 路線、待下一次實際排程回合驗證 | 編譯者 2026-12-22 實測／查核紀錄（排程實跑未驗證） | F3 |
 
 ## 相關
 
