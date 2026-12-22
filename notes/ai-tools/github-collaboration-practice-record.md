@@ -132,6 +132,6 @@ CI 設計分兩級，是這次最重要的取捨：
 - 公開 repo 現況：jay-second-brain index 頁首（版本以該處為準）、CHANGELOG.md、Releases 頁 v2.6.0、ruleset protect-main 設定頁。
 - 本文件為經驗整理，未經 publish_gate 兩關與人工簽核前不入公開 repo。
 
-相關頁：[[AI 與人協作 GitHub 指導手冊]]
+相關頁：[[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
 
 - [[guides/muse-automation-dispatch-guide|Muse 自動化派工指南：免費 worker 與 AI CLI 團隊實作紀錄]]
