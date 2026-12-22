@@ -312,6 +312,7 @@ updated: 2026-12-17
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/wu-tsung-min-youtube-course|吳聰敏課程影音頻道]]
+- [[notes/taiwan-culture/wu-congmin-taiwan-economy-400-course-index|吳聰敏《台灣經濟四百年》課程索引]]
 
 反向連結清單（2026-12-17 逐條核對公開 repo 現行版與各擴寫草稿版；簽核 publishable 前清零，不擅自改其他篇）：
 
