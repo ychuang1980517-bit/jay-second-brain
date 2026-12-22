@@ -83,3 +83,4 @@ updated: 2026-12-18
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years|吳聰敏台灣經濟四百年]]
