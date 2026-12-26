@@ -69,7 +69,20 @@ def check() -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+def report() -> None:
+    """互查清單：逐本列應有來源，對方開共享筆記本逐項打勾比對。"""
+    entries = json.loads(MANIFEST.read_text(encoding="utf-8"))["entries"]
+    for nb in sorted({e["notebook"] for e in entries}):
+        rows = [e for e in entries if e["notebook"] == nb]
+        print(f"\n## {nb}（owner={rows[0]['owner']}，{len(rows)} 來源）")
+        for e in rows:
+            print(f"- [{e['status']}] {e['path']}")
+
+
 if __name__ == "__main__":
+    if "--report" in sys.argv:
+        report()
+        sys.exit(0)
     errors, warnings = check()
     for w in warnings:
         print(f"::warning::{w}")
