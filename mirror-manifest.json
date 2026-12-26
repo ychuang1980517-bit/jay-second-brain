@@ -1,0 +1,810 @@
+{
+ "note": "NotebookLM 鏡像分工清單。taiwan-culture 由麻糬照歷史時期分本（筆記本名為暫定，麻糬可改名後回填），其餘由阿文。每本上限 50 來源。status=mirrored 時回填 mirrored_hash（sha256 前16碼），CI 以 scripts/check_mirror_manifest.py 檢查漏列/重複/超限/過期。",
+ "entries": [
+  {
+   "path": "CHANGELOG.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "README.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "SCHEMA.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "guides/ai-github-handbook.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "guides/ai-team-free-record.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "guides/muse-automation-dispatch-guide.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "guides/taigi-production/README.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "guides/taigi-production/Taigi_Production_Runtime_instructions.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "index.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-cli/fcc-team-integration.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-cli/herdr-multi-agent.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-cli/herdr-roles-dispatch.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/ai-dilemma-discourse-critique.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/desktop-commander-mcp-gemini.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/gemini-notebook-source-anchored-rag.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/github-collaboration-practice-record.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/gradient-descent-to-mingpt.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/johansson-voice-dispute.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/lamda-consciousness-turing-test.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/mcp-skill-tools-summary.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/programming-as-foreign-language.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/skillops-suite-comparison.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/second-brain/how-to-build-second-brain.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/228-folk-commemoration.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/austronesian-taiwan-prehistory-evidence.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/austronesian-view-curriculum.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/cabbage-highland-agriculture.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/chang-chao-ying-memoir-228.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/chen-cheng-po-farewell-letter.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/chiang-kai-shek-reassessment.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/chou-wan-yao-228-eve.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/cunk-on-earth-discussion.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/data-pollution-green-island-1954.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-betrayed-guangfu.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-betrayed-kerr.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-eleven-provinces.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/heritage-preservation-taiwan.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/hsu-chung-hsin.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/hsu-hsueh-chi-oral-history.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/hu-ren-dou.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/indigenous-ancient-script-claim.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/indigenous-name-parallel-registration.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/ishioka-hanaoka.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/keelung-before-spanish.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-aftermath.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-americans-in-uniform.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-appendices.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-behind-reform-facade.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-cairo-declaration.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-eve-of-disaster.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-february-incident.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-free-formosa.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-frontier-tradition.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-government-of-merchants.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-island-x.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-march-massacre.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-necessary-state-socialism.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-reform-administration.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-republican-decade.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-retreat-to-formosa.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-search-for-recognition.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-surrender-1945.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-town-meetings.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-turning-point.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-two-chinas.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-unrra-cnrra.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-unwelcome-witnesses.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-year-of-disenchantment.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kheh-lang-not-hakka-name.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kinoshita-grilled-corn-taigi.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/kuma-academy-civil-defense-pack.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-01",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/lin-family-massacre-james-boag.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/lin-panlong-taiwan-classics.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/lithuania-taiwan-representative-office.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/lost-hundred-taiwan-history.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/map-1894-qinggang-ao.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/march-8-reinforcements-keelung-1947.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/march-massacre-oral-history-1947.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/mother-tongue-rights-public-services.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/nationality-order-pingpu-status.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/pingpu-intermarriage-yeh.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/place-name-changes-1920.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/qiaotou-temple-xinshi.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/qing-migration-genetics-debate.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/rover-incident-qing-rule.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/shitoushe-incident-1875.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/sinkan-manuscripts.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-1980s-nostalgia-evidence.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-baseball-indigenous-players.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-democracy-songs.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-first-school-sinkan.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-history-comics-index.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-history-overview.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-history-reading-list-index.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-old-place-names-map.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/taiwanese-opera-wartime-control-legend.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/tea-gold-business-war.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/toketok-le-gendre.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/transitional-justice-case-identification.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/tsai-ah-sin.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/tsiankok-formosa-page-survey.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/untold-herstory-review.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/wild-lily-era-520.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/wild-lily-first-night-1990.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/wu-congmin-taiwan-economy-400-course-index.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/wu-tsung-min-youtube-course.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "notes/taiwan-culture/yang-kuei-227.md",
+   "owner": "mochi",
+   "notebook": "taiwan-history-02",
+   "status": "pending",
+   "mirrored_hash": null
+  },
+  {
+   "path": "purpose.md",
+   "owner": "arwen",
+   "notebook": "second-brain-other-01",
+   "status": "pending",
+   "mirrored_hash": null
+  }
+ ]
+}

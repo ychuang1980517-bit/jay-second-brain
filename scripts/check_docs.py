@@ -667,6 +667,16 @@ for _name in ("SCHEMA.md", "README.md", "CHANGELOG.md", "purpose.md", "index.md"
     if re.search(r"扣留.{0,12}(未入|不入|存在)", _t):
         warnings.append(f"{_name}: [Q12W] 規則檔宣告扣留件存在（公開版應移除）")
 
+# NotebookLM 鏡像分工檢查（防重工/漏列/一本超 50 來源；過期只 warning）
+try:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from check_mirror_manifest import check as _mirror_check
+    _m_errors, _m_warnings = _mirror_check()
+    errors.extend(f"[mirror] {e}" for e in _m_errors)
+    warnings.extend(f"[mirror] {w}" for w in _m_warnings)
+except Exception as _e:  # 檢查器本身壞掉也要擋，不可靜默放行
+    errors.append(f"[mirror] check_mirror_manifest 執行失敗: {_e}")
+
 for w in warnings:
     print(f"::warning::{w}")
 for e in errors:
