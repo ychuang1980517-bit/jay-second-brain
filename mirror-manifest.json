@@ -5,183 +5,183 @@
    "path": "CHANGELOG.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "d96c82c813531f61"
   },
   {
    "path": "README.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "33f35977fbf6c82f"
   },
   {
    "path": "SCHEMA.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "0accba5bfc324d14"
   },
   {
    "path": "guides/ai-github-handbook.md",
    "owner": "arwen",
    "notebook": "guides",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "8c09fbcbd3c83221"
   },
   {
    "path": "guides/ai-team-free-record.md",
    "owner": "arwen",
    "notebook": "guides",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "57eb8abcbef6a843"
   },
   {
    "path": "guides/muse-automation-dispatch-guide.md",
    "owner": "arwen",
    "notebook": "guides",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "024a6f3cbabab59f"
   },
   {
    "path": "guides/taigi-production/README.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "aef215bb6bc46c5b"
   },
   {
    "path": "guides/taigi-production/Taigi_Production_Runtime_instructions.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "0bde577dba6468d8"
   },
   {
    "path": "guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "02cb0aa576ddc2a8"
   },
   {
    "path": "index.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "5c48767707483b80"
   },
   {
    "path": "notes/ai-cli/fcc-team-integration.md",
    "owner": "arwen",
    "notebook": "ai-cli",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "e1d30fe09c643577"
   },
   {
    "path": "notes/ai-cli/herdr-multi-agent.md",
    "owner": "arwen",
    "notebook": "ai-cli",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "250b495bef434210"
   },
   {
    "path": "notes/ai-cli/herdr-roles-dispatch.md",
    "owner": "arwen",
    "notebook": "ai-cli",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "ff1fc022f710a762"
   },
   {
    "path": "notes/ai-tools/ai-dilemma-discourse-critique.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "e85b7f8d1e454501"
   },
   {
    "path": "notes/ai-tools/desktop-commander-mcp-gemini.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "876495aa7fffc33b"
   },
   {
    "path": "notes/ai-tools/gemini-notebook-source-anchored-rag.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "cb019d38905fae9c"
   },
   {
    "path": "notes/ai-tools/github-collaboration-practice-record.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "cc41e7da043aa93c"
   },
   {
    "path": "notes/ai-tools/gradient-descent-to-mingpt.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "f4864786f7021351"
   },
   {
    "path": "notes/ai-tools/johansson-voice-dispute.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "59921d4a52875e19"
   },
   {
    "path": "notes/ai-tools/lamda-consciousness-turing-test.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "021e7d788db9dfd0"
   },
   {
    "path": "notes/ai-tools/mcp-skill-tools-summary.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "ed9eb4dda24ec79c"
   },
   {
    "path": "notes/ai-tools/programming-as-foreign-language.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "ca3095630ded95ee"
   },
   {
    "path": "notes/ai-tools/skillops-suite-comparison.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "c706f202632e306e"
   },
   {
    "path": "notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "85a83343d3ed207f"
   },
   {
    "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
    "owner": "arwen",
    "notebook": "cross-machine",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "b67e6402367932b4"
   },
   {
    "path": "notes/second-brain/how-to-build-second-brain.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "0101a5adba2af672"
   },
   {
    "path": "notes/taiwan-culture/228-folk-commemoration.md",
@@ -803,8 +803,8 @@
    "path": "purpose.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
-   "status": "pending",
-   "mirrored_hash": null
+   "status": "mirrored",
+   "mirrored_hash": "a3630b50820731bd"
   }
  ]
 }
