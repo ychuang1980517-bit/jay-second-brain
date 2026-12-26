@@ -2,9 +2,10 @@
 """NotebookLM 鏡像分工檢查：防重工、防漏、防一本塞爆。
 
 分工（2026-12-26 維護者定）：台灣歷史文化（notes/taiwan-culture/）
-由麻糬照歷史時期分本鏡像；其餘（AI 工具、第二大腦方法、指南、
-根目錄規則檔）由阿文鏡像。每本筆記本上限 50 來源，用滿才開下一本
-（免費版 100 本，用好 5,000 來源）。
+由麻糬照歷史時期分本鏡像（已弄好，勿更動其分本）；其餘由阿文
+照分類一類一本（ai-tools／ai-cli／cross-machine／taigi-production／
+guides／second-brain-method），分類長大到 50 來源才開同類第二本。
+每本上限 50 來源（免費版 100 本，用好 5,000 來源）。
 
 真相是 mirror-manifest.json：每頁恰好一列，標 owner／notebook／
 status（pending|mirrored）／mirrored_hash。CI 擋三件事：
@@ -28,6 +29,18 @@ MAX_SOURCES = 50
 
 def expected_owner(rel: str) -> str:
     return "mochi" if rel.startswith("notes/taiwan-culture/") else "arwen"
+
+
+def expected_notebook(rel: str) -> str | None:
+    """阿文分類一類一本；麻糬時期分本由麻糬定，回 None 不檢查。"""
+    for prefix, nb in (("notes/ai-tools/", "ai-tools"),
+                       ("notes/ai-cli/", "ai-cli"),
+                       ("notes/cross-machine/", "cross-machine"),
+                       ("guides/taigi-production/", "taigi-production"),
+                       ("guides/", "guides")):
+        if rel.startswith(prefix):
+            return nb
+    return None if rel.startswith("notes/taiwan-culture/") else "second-brain-method"
 
 
 def repo_pages() -> list[str]:
@@ -63,6 +76,10 @@ def check() -> tuple[list[str], list[str]]:
         want = expected_owner(e["path"])
         if e["owner"] != want:
             errors.append(f"{e['path']}: owner={e['owner']}，分工規則應為 {want}")
+        want_nb = expected_notebook(e["path"])
+        if want_nb and not (e["notebook"] == want_nb
+                            or e["notebook"].startswith(want_nb + "-")):
+            errors.append(f"{e['path']}: notebook={e['notebook']}，分類應為 {want_nb}")
         if e.get("status") == "mirrored" and e["path"] in pages:
             if e.get("mirrored_hash") != file_hash(e["path"]):
                 warnings.append(f"{e['path']}: 鏡像過期（{e['owner']}／{e['notebook']} 待更新）")

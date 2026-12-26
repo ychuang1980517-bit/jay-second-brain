@@ -1,185 +1,185 @@
 {
- "note": "NotebookLM 鏡像分工清單。taiwan-culture 由麻糬照歷史時期分本（筆記本名為暫定，麻糬可改名後回填），其餘由阿文。每本上限 50 來源。status=mirrored 時回填 mirrored_hash（sha256 前16碼），CI 以 scripts/check_mirror_manifest.py 檢查漏列/重複/超限/過期。",
+ "note": "NotebookLM 鏡像分工清單。taiwan-culture 由麻糬照歷史時期分本（已弄好，勿更動其分本）；其餘由阿文照分類一類一本（ai-tools/ai-cli/cross-machine/taigi-production/guides/second-brain-method），分類長大到 50 來源才開同類第二本。status=mirrored 時回填 mirrored_hash（sha256 前16碼），CI 以 scripts/check_mirror_manifest.py 檢查漏列/重複/超限/過期。",
  "entries": [
   {
    "path": "CHANGELOG.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "second-brain-method",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "README.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "second-brain-method",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "SCHEMA.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "second-brain-method",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "guides/ai-github-handbook.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "guides",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "guides/ai-team-free-record.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "guides",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "guides/muse-automation-dispatch-guide.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "guides",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "guides/taigi-production/README.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "taigi-production",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "guides/taigi-production/Taigi_Production_Runtime_instructions.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "taigi-production",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "taigi-production",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "index.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "second-brain-method",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-cli/fcc-team-integration.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-cli",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-cli/herdr-multi-agent.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-cli",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-cli/herdr-roles-dispatch.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-cli",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/ai-dilemma-discourse-critique.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/desktop-commander-mcp-gemini.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/gemini-notebook-source-anchored-rag.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/github-collaboration-practice-record.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/gradient-descent-to-mingpt.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/johansson-voice-dispute.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/lamda-consciousness-turing-test.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/mcp-skill-tools-summary.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/programming-as-foreign-language.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/skillops-suite-comparison.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "ai-tools",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "cross-machine",
    "status": "pending",
    "mirrored_hash": null
   },
   {
    "path": "notes/second-brain/how-to-build-second-brain.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "second-brain-method",
    "status": "pending",
    "mirrored_hash": null
   },
@@ -802,7 +802,7 @@
   {
    "path": "purpose.md",
    "owner": "arwen",
-   "notebook": "second-brain-other-01",
+   "notebook": "second-brain-method",
    "status": "pending",
    "mirrored_hash": null
   }
