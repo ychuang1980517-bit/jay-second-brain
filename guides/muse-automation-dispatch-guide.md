@@ -211,6 +211,16 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - **實作與實跑證據**：路由工具擴池 18 席（13＋五網頁）逐席標家族，家族去重選席、審查備選制、Sonnet 手動專用、Copilot 日期規則、額度事件紀錄檔、覆蓋清單握手工具，27 項測試通過。2026-12-25 照新制實跑一輪公開前審查：輸出 Claude 家（Kiro Haiku）與 OpenAI 家（Codex）逐批獨立輸出、覆蓋握手全通過，審查 Google 家裁決兩批有條件放行，修正後第一批開 PR #109（S8）交交叉審核。過程中網頁通道附件額度牆、同家族換 CLI 通道、備選席逾時與 503 皆記錄入額度紀錄，未降低審查家數。
 - **工具化**：代理自己的額度問題能工具化就做成工具重複使用；GitHub 是開源工具寶庫，遇問題先搜尋公開工具／解法，過安全稽核、免費無中資才採用（維護者已授權自動搜尋）。
 
+### AI 團隊能力實測結果（麻糬實例，2026-12-25／26 實測）
+
+八家 18 席同題三測：附件文字檔（驗證碼＋學校＋年份）、圖檔（圖內 Code＋Number）、附來源三題（牛津學堂創立年與創辦人、1947 年陳儀請兵電報日期、Kerr《Formosa Betrayed》出版年與出版社；每題結論加至少一條完整 URL）。測試材料先過公開邊界，原始輸出存私人區。以下 F3 實測紀錄。
+
+- **附件真上傳**：網頁五席（Claude／ChatGPT／Gemini／Grok／Perplexity）全 PASS。CLI 只有 Kiro Haiku 現行呼叫方式直接讀本機檔 PASS；Codex 兩席與 Copilot 是 sandbox／權限參數擋讀檔（不證明模型無讀檔能力），材料改貼 prompt。API 三通道 helper 為 text-only，附件一律貼內文。
+- **圖片**：網頁 ChatGPT／Gemini／Perplexity／Grok PASS；網頁 Claude 上傳控制失敗（非模型視覺證據）。非網頁 12 席現行通道不支援收圖，宣稱多模態者經現行路由無法驗證，不以 OCR 冒充。
+- **Grok 補測（2026-12-26）**：12-25 首測被 Cloudflare 三擺擋、記 FAIL；12-26 重試自動檢查自行通過（重載 0/3，上傳期間人機檢查亦自行消失），附件與圖片 PASS。來源題 Q1／Q3 對、Q2 日期答 3 月 6 日錯（正解 3 月 2 日「寅冬亥親電」），但「FRUS 未收該電報原文」說明正確、未捏造。結論：Grok 擋與不擋是風險評分浮動，重載三擺規則保留；來源題正確率弱於其他四網頁席。
+- **Perplexity 附來源獨特性：不成立為獨有能力**。同題三測 ChatGPT／Gemini／Claude 網頁席來源題亦 PASS 且結論大致正確，Perplexity 與 Gemini 同級、Claude URL 更多、ChatGPT 以較少 URL 達標。附來源是網頁席共同能力，不是 Perplexity 獨占席位理由；選席照家族多樣性，不為來源題保留專席。非網頁席附來源普遍弱：URL 逐條實開後對應率低，常見以消歧義頁／卷首頁／首頁充數，重要主張仍逐條開原文核對。
+- **agy 登入完成與模型定案（2026-12-26，取代前文「電話驗證卡住，暫停不用」）**：維護者完成電話驗證與授權碼登入，冒煙測試通過。模型清單 8 領：Gemini Helium／Hydrogen 各四段 effort（High／XHigh／Medium／Low），無 Flash Lite（Flash Lite 為 Gemini API 席）。8 領附件檔與圖檔全 PASS（CLI 直接讀本機檔與圖）；來源題 Low 兩領首跑全對，Medium 以上首跑因想用 command 工具、headless 權限自動擋而無輸出，重跑明講不用 command 工具後 Helium 三段三題全對，URL 為搜尋 grounding 轉址連結。維護者定案：區別不大用較新 Helium 四段，effort 由 Decision 2 依任務選，Hydrogen 不入席。派工注意：agy 來源題 Medium 以上須明講不用 command 工具或加 sandbox，否則無輸出。
+
 ## 出處與回訪
 
 - S1、S2：OpenAI 官方 Help Center，Codex 額度口徑以此為準，引用前重查更新日期。https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits ；https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
