@@ -805,6 +805,54 @@
    "notebook": "second-brain-method",
    "status": "mirrored",
    "mirrored_hash": "a3630b50820731bd"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-overview.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
   }
  ]
 }
