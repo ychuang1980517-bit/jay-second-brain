@@ -81,3 +81,7 @@ obra/superpowers（拆單領方法論）、LuoJiangYong/muse-video-skill（只�
 3. 台語辭典群 L0 登記。
 4. Cloudflare embedding 通道註冊（連動 gbrain 去留）。
 5. anatomy 媒體最小試點；掃描 OCR 缺口另案。
+
+## 相關筆記
+
+- [[notes/ai-tools/repo-analysis-2026-12-27-overview|273 領 REPO 通用詳細解析總覽（2026-12-27 快照）]]

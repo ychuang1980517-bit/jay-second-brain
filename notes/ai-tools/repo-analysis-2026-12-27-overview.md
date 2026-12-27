@@ -65,3 +65,13 @@ qwzx8888-create 星標 81 領、ychu-git 星標 66 領與 repo 167 領去重後�
 ## 每領固定結構
 
 連結（上游為主，fork 另註）／來源與深度／定位（一句話）／主要功能／架構與技術（語言、介面型態、關鍵依賴）／授權／維護狀態（快照）／優點／限制與風險／通用適用場景。
+
+## 相關筆記
+
+- [[notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a|REPO 詳細解析：Muse 生態與 Skills（前半 37 領）]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b|REPO 詳細解析：Muse 生態與 Skills（後半 37 領）]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory|REPO 詳細解析：知識庫／記憶／檢索／攝入（51 領）]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a|REPO 詳細解析：CLI／Agent 編排／基礎設施（前半 52 領）]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b|REPO 詳細解析：CLI／Agent 編排／基礎設施（後半 52 領）]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-taiwan-media|REPO 詳細解析：台語文／台灣／媒體／設計（44 領）]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking|阿文適用排名：273 領 REPO（主觀觀點，2026-12-27）]]
