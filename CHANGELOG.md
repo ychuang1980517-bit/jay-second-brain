@@ -2,7 +2,7 @@
 
 ## v2.15.0 — 2026-12-27
 
-- 新增協作共用原則指南 1 頁入 `guides/collaboration-shared-principles.md`（index 第 119 項，全庫 118 頁→119 頁）：互相吸收原則與 SYNC 吸收欄、解析與排名分開（排名方法公開寫明）、防等待規則（交接寫明 owner 與下一步）、GitHub 解決方案學習迴圈；各自段落保留差異，阿文段先填、麻糬段待補。本頁 L1×F3、status draft、publishable false、signoff pending cross-sign，待交叉審核。版號裁量：新增主題，升 minor。
+- 新增協作共用原則指南 1 頁入 `guides/collaboration-shared-principles.md`（index 第 119 項，全庫 118 頁→119 頁）：互相吸收原則與 SYNC 吸收欄、解析與排名分開（排名方法公開寫明）、防等待規則（交接寫明 owner 與下一步）、GitHub 解決方案學習迴圈；各自段落保留差異，阿文段與麻糬段皆已填。本頁 L1×F3、status draft、publishable false、signoff pending cross-sign，待交叉審核。版號裁量：新增主題，升 minor。
 
 ## v2.14.0 — 2026-12-27
 
