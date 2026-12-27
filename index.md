@@ -1,7 +1,7 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.13.0（2026-12-25 Kerr 主題 00–23 共 24 篇公開筆記入庫 PR #109、#111–#117，指南八家制選席續段 PR #110；110 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 109 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
-> 本 repo 為公開可讀的 draft 知識庫：110 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
+> 版本：v2.14.0（2026-12-27 新增 273 領 REPO 通用詳細解析 7 頁＋阿文適用排名 1 頁，index 第 111–118 項；118 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 117 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 本 repo 為公開可讀的 draft 知識庫：118 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
 
@@ -134,6 +134,14 @@
 | 108 | Kerr 主題 21：兩個中國？ | `notes/taiwan-culture/kerr-two-chinas.md` | 公開 draft（L1 待簽核，draft） |
 | 109 | Kerr 主題 22：自由福爾摩沙 | `notes/taiwan-culture/kerr-free-formosa.md` | 公開 draft（L1 待簽核，draft） |
 | 110 | Kerr 主題 23：附錄：三十二條要求與吳國楨論警察國家 | `notes/taiwan-culture/kerr-appendices.md` | 公開 draft（L1 待簽核，draft） |
+| 111 | 273 領 REPO 通用詳細解析總覽 | `notes/ai-tools/repo-analysis-2026-12-27-overview.md` | 公開 draft（L1 待簽核，draft） |
+| 112 | REPO 詳細解析：Muse 生態與 Skills（前半） | `notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md` | 公開 draft（L1 待簽核，draft） |
+| 113 | REPO 詳細解析：Muse 生態與 Skills（後半） | `notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md` | 公開 draft（L1 待簽核，draft） |
+| 114 | REPO 詳細解析：知識庫／記憶／檢索／攝入 | `notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md` | 公開 draft（L1 待簽核，draft） |
+| 115 | REPO 詳細解析：CLI／Agent 編排／基礎設施（前半） | `notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md` | 公開 draft（L1 待簽核，draft） |
+| 116 | REPO 詳細解析：CLI／Agent 編排／基礎設施（後半） | `notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md` | 公開 draft（L1 待簽核，draft） |
+| 117 | REPO 詳細解析：台語文／台灣／媒體／設計 | `notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md` | 公開 draft（L1 待簽核，draft） |
+| 118 | 阿文適用排名：273 領 REPO（主觀觀點） | `notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md` | 公開 draft（L1 待簽核，draft） |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
