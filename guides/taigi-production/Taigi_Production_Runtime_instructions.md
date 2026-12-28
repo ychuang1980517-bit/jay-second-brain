@@ -191,3 +191,4 @@ Release only after checks pass. For a requested audit, separate alternatives, ev
 - [[guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable]]
 
 - [[guides/taigi-production/README]]
+- [[guides/taigi-production/taigi-dictionary-l0-registry|台語辭典資料集 L0 登記]]
