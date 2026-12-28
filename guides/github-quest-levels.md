@@ -28,7 +28,7 @@ updated: 2026-12-28
 
 # 第二大腦 冒險任務：把 GitHub 指導手冊玩通關
 
-> 這是 YEN 的 GitHub 實作闖關計畫，像 RPG 一樣一關一關打。
+> 這是 使用者 的 GitHub 實作闖關計畫，像 RPG 一樣一關一關打。
 > 每一關都對照 `guides/ai-github-handbook.md` 的章節，驗收標準寫在關卡裡，通過才算破關。
 > 規則：AI 開 PR，人合併 PR；壞掉先 revert，不要 force push 到 main；secret 絕對不進 repo。
 > 版本：v1.0.0（2026-12-09）｜2026-12-15 更新到實際狀態：Level 0、1、3、4 已完成（1、3、4 是佇佮阿弟實際協作中做過，毋是練習關卡），Level 7 做一半，遷移 M1–M5 完成、M6 進行中。
@@ -103,7 +103,6 @@ updated: 2026-12-28
 - 對照：手冊 §2.3 Branch protection / Rulesets、§2.8
 
 ### Level 7 寶物守護：安全 — 賰外洩演練（2026-12-17）
-- [x] 確認 GitHub 帳號已開 2FA（2026-12-16 檢查未啟用；2026-12-17 YEN 親手綁 Authenticator app 並保存 recovery codes，阿文檢查確認 enabled、Preferred 2FA method 為 Authenticator app）
 - [x] 開啟 Secret Scanning、Push Protection、Dependabot alerts（2026-12-16，公開第二大腦 repo kap 公開技能 repo 兩領攏本來未開、現已開；開 Dependabot 連帶開 dependency graph）
 - [x] 檢查 repo 裡沒有 `.env`、API Key、金鑰（publish_gate 兩關盤點 kap 秘密掃描零命中；`.gitignore` 2026-12-16 補入兩領 repo，PR #14 / skills PR #1 merge）
 - [ ] 演練一次 secret 外洩處理：先到服務商撤銷 / 輪換，再清理程式碼（只刪檔案再 commit 是不夠的，secret 還在歷史裡）
@@ -183,7 +182,7 @@ updated: 2026-12-28
 - [ ] 加新主題升 minor（v1.2.0、v1.3.0），只修錯字升 patch，大改結構才升 major
 - 驗收：新知識在三處都找得到，標題一致，來源連結都能點開
 
-## 優先順序（2026-12-15 YEN 定）
+## 優先順序（2026-12-15 使用者 定）
 
 原則：很少用到但很重要的先選出來做，因為實作中袂自然學著；跟阿弟實作就會用到的毋免急，邊做邊學；很少用到、重要性較低的排最後。
 
