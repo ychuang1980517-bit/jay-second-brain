@@ -88,3 +88,9 @@ updated: 2026-12-27
 - 教育部辭典現行官方條數（第三方稱 29,592，未經官方頁複核）。
 - 甘字典 1913 原著公有領域狀態與自行數位化可行性。
 - iTaigi 網站即時新增詞條的 CC0 涵蓋範圍。
+
+## 相關
+
+- [[guides/taigi-production/README|Taigi Production 指南入口]]
+- [[guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable|Taigi Production Specification]]
+- [[guides/taigi-production/Taigi_Production_Runtime_instructions|Taigi Production Runtime instructions]]
