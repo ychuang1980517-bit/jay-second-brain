@@ -321,3 +321,4 @@ When evidence remains incomplete, choose the least misleading defensible wording
 - [[guides/taigi-production/Taigi_Production_Runtime_instructions]]
 
 - [[guides/taigi-production/README]]
+- [[guides/taigi-production/taigi-dictionary-l0-registry|台語辭典資料集 L0 登記]]
