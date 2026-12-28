@@ -43,11 +43,23 @@
    "status": "pending"
   },
   {
+   "path": "guides/github-quest-levels.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "pending"
+  },
+  {
    "path": "guides/muse-automation-dispatch-guide.md",
    "owner": "arwen",
    "notebook": "guides",
    "status": "mirrored",
    "mirrored_hash": "024a6f3cbabab59f"
+  },
+  {
+   "path": "guides/second-brain-decision-log.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "pending"
   },
   {
    "path": "guides/taigi-production/README.md",
@@ -71,7 +83,37 @@
    "mirrored_hash": "02cb0aa576ddc2a8"
   },
   {
+   "path": "guides/taigi-production/analysis.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
+  },
+  {
+   "path": "guides/taigi-production/batch-intake.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
+  },
+  {
+   "path": "guides/taigi-production/dress-paper-taigi.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
+  },
+  {
+   "path": "guides/taigi-production/dress-paper-terms-verification.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
+  },
+  {
    "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
+  },
+  {
+   "path": "guides/taigi-production/verification-3-pending.md",
    "owner": "arwen",
    "notebook": "taigi-production",
    "status": "pending"
