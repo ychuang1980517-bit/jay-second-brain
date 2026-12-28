@@ -107,3 +107,5 @@ updated: 2026-12-17
 
 - [[guides/taigi-production/Taigi_Production_Runtime_instructions]]
 - [[guides/taigi-production/taigi-dictionary-l0-registry|台語辭典資料集 L0 登記]]
+
+相關回收頁：[[guides/taigi-production/analysis|Taigi Production 解析]]、[[guides/taigi-production/batch-intake|批量校對收件]]、[[guides/taigi-production/verification-3-pending|三份證據核對]]、[[guides/taigi-production/dress-paper-taigi|服飾論文台語文]]、[[guides/taigi-production/dress-paper-terms-verification|服飾詞彙查證]]
