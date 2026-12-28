@@ -40,13 +40,15 @@
    "path": "guides/collaboration-shared-principles.md",
    "owner": "arwen",
    "notebook": "guides",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "1c8c4cd0514b50c0"
   },
   {
    "path": "guides/github-quest-levels.md",
    "owner": "arwen",
    "notebook": "guides",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "bfe595c0e230c12d"
   },
   {
    "path": "guides/muse-automation-dispatch-guide.md",
@@ -59,7 +61,8 @@
    "path": "guides/second-brain-decision-log.md",
    "owner": "arwen",
    "notebook": "guides",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "569499f273d1eab7"
   },
   {
    "path": "guides/taigi-production/README.md",
@@ -86,43 +89,50 @@
    "path": "guides/taigi-production/analysis.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "1164beaed7ef8d74"
   },
   {
    "path": "guides/taigi-production/batch-intake.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "38b6ca392fd9babb"
   },
   {
    "path": "guides/taigi-production/dress-paper-taigi.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "182df94ac28c6be5"
   },
   {
    "path": "guides/taigi-production/dress-paper-terms-verification.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "3bdb2709f72590d8"
   },
   {
    "path": "guides/taigi-production/missing-evidence.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "2c78e8a5b512722e"
   },
   {
    "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "4077647027350a02"
   },
   {
    "path": "guides/taigi-production/verification-3-pending.md",
    "owner": "arwen",
    "notebook": "taigi-production",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "317f676f30b9e2ee"
   },
   {
    "path": "index.md",
@@ -170,7 +180,8 @@
    "path": "notes/ai-tools/evaluation-supplement-index-2026-12-28.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "a9fa43b50ea00cc9"
   },
   {
    "path": "notes/ai-tools/gemini-notebook-source-anchored-rag.md",
@@ -225,49 +236,57 @@
    "path": "notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "71ba569529c23a5c"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "1e32c8f1b87ac006"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "ae7ba7a053e8306b"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "2a92f8c045a41a56"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "863ce64d42832719"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "41ce855453171810"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-overview.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "dce5d6a3e8b910fd"
   },
   {
    "path": "notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "7c62aec3541c8388"
   },
   {
    "path": "notes/ai-tools/skillops-suite-comparison.md",
@@ -287,7 +306,8 @@
    "path": "notes/ai-tools/tool-evaluation-pilots-2026-12-28.md",
    "owner": "arwen",
    "notebook": "ai-tools",
-   "status": "mirrored"
+   "status": "mirrored",
+   "mirrored_hash": "e83bf78b3e92998b"
   },
   {
    "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
