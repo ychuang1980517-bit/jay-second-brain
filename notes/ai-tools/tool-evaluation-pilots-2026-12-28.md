@@ -57,4 +57,4 @@ updated: 2026-12-28
 
 ## 相關筆記
 
-[[notes/ai-tools/repo-analysis-2026-12-27-overview|273 領 REPO 通用詳細解析總覽]]、[[notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking|阿文適用排名]]、[[guides/collaboration-shared-principles|協作共用原則]]
+[[notes/ai-tools/repo-analysis-2026-12-27-overview|273 領 REPO 通用詳細解析總覽]]、[[notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking|阿文適用排名]]、[[guides/collaboration-shared-principles|協作共用原則]]、[[notes/ai-tools/evaluation-supplement-index-2026-12-28|工具評鑑補充登記索引]]
