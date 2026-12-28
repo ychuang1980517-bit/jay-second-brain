@@ -37,12 +37,12 @@ updated: 2026-12-28
 - frontmatter 規範見 SCHEMA.md：reviewed 非布林、stale_after 只給快變事實、lang 用 BCP 47、不加 confidence。
 - 內容授權 CC BY-SA 4.0（第三方引用內容依其原授權，見 LICENSE）。
 - 12 份主筆記寫入 33 條 wikilinks（gbrain 圖譜實測 33 條全數擷取）。
-- 依據：長久架構研究（29+1 專案分級）與 AI 團隊 Consult 諮詢，YEN 2026-12-12 拍板。
+- 依據：長久架構研究（29+1 專案分級）與 AI 團隊 Consult 諮詢，使用者 2026-12-12 拍板。
 
 ## [2026-12-13] decision | 兩個 Muse 合作規則
 
 - fork 方負責台灣歷史文化藝術與主臉書挖掘，自己寫、開 PR，上游審格式與來源；上游領域材料由 fork 方送進 inbox/links-from-fork.md 佇列，上游整理寫入。
-- 公開邊界：主臉書先盤點標公開範圍，等 YEN 核准才寫入；朋友限定、私人與第三人內容不進公開 repo。
+- 公開邊界：主臉書先盤點標公開範圍，等 使用者 核准才寫入；朋友限定、私人與第三人內容不進公開 repo。
 - 完整情境規則見 README「兩個 Muse 合作情境全盤規則」。
 
 ## 相關筆記
