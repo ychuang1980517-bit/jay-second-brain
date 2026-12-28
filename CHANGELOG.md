@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.19.0 — 2026-12-28
+
+- 私人 repo 全盤點回收 7 頁（index 第 123–129 項）：GitHub 闖關地圖、Taigi 解析／批量收件／三份證據核對、服飾論文台語文譯作與詞彙查證、決策日誌。版權內容（Formosa Betrayed 校對／報告、詞彙庫、小王子台譯）與重複封存 repo 不回收。L1×FU draft、publishable false。全庫 122 頁→129 頁，index／README／purpose／manifest 同步。
+
 ## v2.18.0 — 2026-12-28
 
 - 新增工具評鑑補充登記索引 1 頁（index 第 122 項，99 筆）：273 解析後新增評鑑逐筆登記裁決，含網頁、文章與附件來源；L1×F3 draft、publishable false。全庫 121 頁→122 頁，index／README／purpose／manifest 同步。
