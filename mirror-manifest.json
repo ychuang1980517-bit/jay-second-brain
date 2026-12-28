@@ -37,6 +37,12 @@
    "mirrored_hash": "57eb8abcbef6a843"
   },
   {
+   "path": "guides/collaboration-shared-principles.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "pending"
+  },
+  {
    "path": "guides/muse-automation-dispatch-guide.md",
    "owner": "arwen",
    "notebook": "guides",
@@ -63,6 +69,12 @@
    "notebook": "taigi-production",
    "status": "mirrored",
    "mirrored_hash": "02cb0aa576ddc2a8"
+  },
+  {
+   "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
   },
   {
    "path": "index.md",
@@ -156,6 +168,54 @@
    "mirrored_hash": "ca3095630ded95ee"
   },
   {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-overview.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
+  },
+  {
    "path": "notes/ai-tools/skillops-suite-comparison.md",
    "owner": "arwen",
    "notebook": "ai-tools",
@@ -168,6 +228,12 @@
    "notebook": "ai-tools",
    "status": "mirrored",
    "mirrored_hash": "85a83343d3ed207f"
+  },
+  {
+   "path": "notes/ai-tools/tool-evaluation-pilots-2026-12-28.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "pending"
   },
   {
    "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
@@ -805,66 +871,6 @@
    "notebook": "second-brain-method",
    "status": "mirrored",
    "mirrored_hash": "a3630b50820731bd"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-overview.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md",
-   "owner": "arwen",
-   "notebook": "ai-tools",
-   "status": "pending"
-  },
-  {
-   "path": "guides/collaboration-shared-principles.md",
-   "owner": "arwen",
-   "notebook": "guides",
-   "status": "pending"
-  },
-  {
-   "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
-   "owner": "arwen",
-   "notebook": "taigi-production",
-   "status": "pending"
   }
  ]
 }
