@@ -263,8 +263,8 @@ updated: 2026-12-28
 
 ## 相關筆記
 
-- [[guides/taigi-production/formosa-betrayed/progress|Formosa Betrayed 校對進度]]
-- [[guides/taigi-production/formosa-betrayed/reports/report_all|Formosa Betrayed 總報告]]
+- Formosa Betrayed 校對進度（私人保存）
+- Formosa Betrayed 總報告（私人保存）
 - [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
 
 ## 相關筆記
