@@ -2,7 +2,7 @@
 title: GitHub 闖關任務地圖（QUEST）
 type: synthesis
 aliases: []
-categories: [guides, github]
+categories: [method, second-brain]
 sources:
   - title: 私人封存 repo 盤點回收（原創文件，2026-12-28 公開）
     url: null
