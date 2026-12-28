@@ -94,3 +94,5 @@ updated: 2026-12-27
 - [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
 - [[notes/ai-tools/tool-evaluation-pilots-2026-12-28|工具評鑑與試點報告彙整]]
 - [[notes/ai-tools/repo-analysis-2026-12-27-overview|273 領 REPO 通用詳細解析總覽]]
+
+相關回收頁：[[guides/github-quest-levels|GitHub 闖關任務地圖]]、[[guides/second-brain-decision-log|決策日誌]]
