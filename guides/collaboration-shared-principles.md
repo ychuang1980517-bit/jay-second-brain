@@ -87,3 +87,10 @@ updated: 2026-12-27
 - 負責：台灣歷史、文化、文學、藝術知識庫，含臉書珍藏挖掘、查證定稿與地圖／鏡像同步；標產品適配跨界交接。
 - 吸收落點：記憶、技能、學習帳本；每日 SYNC 盤點附吸收欄，欠吸收補讀補記，吸收條目標明來源 PR 編號。
 - 排名觀點：可參考阿文適用排名，也可自己選擇；評分依（1）與台灣文化領域的契合度、（2）與現有機制互補或重複、（3）免費、無中資與成本風險三軸，方法如第二節，權重依負責領域調整。
+
+## 相關
+
+- [[guides/muse-automation-dispatch-guide|Muse 自動化派工指南]]
+- [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
+- [[notes/ai-tools/tool-evaluation-pilots-2026-12-28|工具評鑑與試點報告彙整]]
+- [[notes/ai-tools/repo-analysis-2026-12-27-overview|273 領 REPO 通用詳細解析總覽]]
