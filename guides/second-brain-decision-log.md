@@ -2,7 +2,7 @@
 title: 第二大腦決策日誌（架構定案紀錄）
 type: synthesis
 aliases: []
-categories: [second-brain-method, guides]
+categories: [method, second-brain]
 sources:
   - title: 私人封存 repo 盤點回收（原創文件，2026-12-28 公開）
     url: null
