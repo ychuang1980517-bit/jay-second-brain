@@ -275,3 +275,4 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - [[guides/ai-team-free-record|五家 AI 免費版實測紀錄與分工建議]]
 - [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
 - [[notes/ai-tools/github-collaboration-practice-record|兩個公開 repo 的 GitHub 安全與協作設定：一次實作紀錄]]
+- [[guides/collaboration-shared-principles|協作共用原則]]
