@@ -1,7 +1,7 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.17.0（2026-12-28 新增工具評鑑與試點報告彙整 1 頁，index 第 121 項；121 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 120 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
-> 本 repo 為公開可讀的 draft 知識庫：121 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
+> 版本：v2.18.0（2026-12-28 新增工具評鑑補充登記索引 1 頁，index 第 122 項；122 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 121 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 本 repo 為公開可讀的 draft 知識庫：122 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
 
@@ -145,6 +145,7 @@
 | 119 | 協作共用原則：互相吸收、解析與排名分開、防等待、學習迴圈 | `guides/collaboration-shared-principles.md` | 公開 draft（L1 待簽核，draft） |
 | 120 | 台語辭典資料集 L0 登記：公開四份與授權邊界 | `guides/taigi-production/taigi-dictionary-l0-registry.md` | 公開 draft（L1 待簽核，draft） |
 | 121 | 工具評鑑與試點報告彙整（2026-12-27／28） | `notes/ai-tools/tool-evaluation-pilots-2026-12-28.md` | 公開 draft（L1 待簽核，draft） |
+| 122 | 工具評鑑補充登記索引（99 筆） | `notes/ai-tools/evaluation-supplement-index-2026-12-28.md` | 公開 draft（L1 待簽核，draft） |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
