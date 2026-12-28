@@ -75,3 +75,4 @@ qwzx8888-create 星標 81 領、ychu-git 星標 66 領與 repo 167 領去重後�
 - [[notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b|REPO 詳細解析：CLI／Agent 編排／基礎設施（後半 52 領）]]
 - [[notes/ai-tools/repo-analysis-2026-12-27-taiwan-media|REPO 詳細解析：台語文／台灣／媒體／設計（44 領）]]
 - [[notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking|阿文適用排名：273 領 REPO（主觀觀點，2026-12-27）]]
+- [[guides/collaboration-shared-principles|協作共用原則]]
