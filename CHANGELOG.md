@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.18.0 — 2026-12-28
+
+- 新增工具評鑑補充登記索引 1 頁（index 第 122 項，99 筆）：273 解析後新增評鑑逐筆登記裁決，含網頁、文章與附件來源；L1×F3 draft、publishable false。全庫 121 頁→122 頁，index／README／purpose／manifest 同步。
+
 ## v2.17.0 — 2026-12-28
 
 - 新增工具評鑑與試點報告彙整 1 頁（index 第 121 項）：2026-12-27 夜 17 項與 12-28 X 收藏 8 領評鑑裁決摘要、十領隔離試點裁決表、好作法技能沉澱索引；L1×F3 draft、publishable false、signoff pending。全庫 120 頁→121 頁（L1 120 篇、L2 1 篇），index／README／purpose 同步。版號裁量：新增主題頁升 minor。
