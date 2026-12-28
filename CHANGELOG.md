@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.17.0 — 2026-12-28
+
+- 新增工具評鑑與試點報告彙整 1 頁（index 第 121 項）：2026-12-27 夜 17 項與 12-28 X 收藏 8 領評鑑裁決摘要、十領隔離試點裁決表、好作法技能沉澱索引；L1×F3 draft、publishable false、signoff pending。全庫 120 頁→121 頁（L1 120 篇、L2 1 篇），index／README／purpose 同步。版號裁量：新增主題頁升 minor。
+
 ## v2.16.0 — 2026-12-27
 
 - 新增台語辭典資料集 L0 登記 1 頁入 `guides/taigi-production/taigi-dictionary-l0-registry.md`（index 第 120 項，全庫 119 頁→120 頁）：公開四份逐領登記（台華線頂對照典 91,339、台灣白話基礎語句 5,429、台灣植物名彙 1,722 皆 CC BY-SA 4.0；iTaigi 華台對照典 19,046 CC0；逐領 license 欄位、來源連結、署名要求、查證日期），授權邊界節（NC-SA 四份與教育部 ND 只作私人引用不入公開內容、code MIT 不等於資料授權、自有工作試算表逐分頁分流原則），後續 L1 整理流程建議。只登記不匯入辭典內容。本頁 L1×F3、status draft、publishable false、signoff pending cross-sign，待交叉審核。版號裁量：新增主題，升 minor。
