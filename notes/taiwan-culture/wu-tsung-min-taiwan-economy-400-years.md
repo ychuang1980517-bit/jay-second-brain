@@ -314,6 +314,7 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/wu-tsung-min-youtube-course|吳聰敏課程影音頻道]]
 - [[notes/taiwan-culture/wu-congmin-taiwan-economy-400-course-index|吳聰敏《台灣經濟四百年》課程索引]]
 - [[notes/taiwan-culture/yi-chin-chuan-tokyo-office|易錦銓與台經院東京事務所（悼文主張層）]]
+- [[notes/taiwan-culture/formosa-plastics-science-park-critique|台塑起源、新竹科學園區與美援敘事批判]]
 
 反向連結清單（2026-12-17 逐條核對公開 repo 現行版與各擴寫草稿版；簽核 publishable 前清零，不擅自改其他篇）：
 
