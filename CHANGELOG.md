@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.20.1 — 2026-12-29
+
+- SCHEMA 修訂 v2.13.0（1-b-5／1-b-6，差異表兩邊仝版確認）：`guides/` 方法／流程型條目免 claim 對帳表（外部事實主張仍須就近附來源、既有 7 檔 claim 表保留照查、`notes/` 含 ai-tools 必備不豁免）；Q16 留言節標記定版句式（「文章公開範圍：公開／非公開／未核實；事實核實狀態：已核實／未核實」，舊式寫法 Q16W 警告待遷移）、Q17 只認節首明標「文章公開範圍：公開」、節標題辨識擴留言摘要／留言主張、無留言豁免須節首明標且無摘要實質。check_docs 同步實作，成對測試擴充五組。backlog 48→43（Q3 19→10 guides 豁免 9 檔；Q16／Q17 各新增 2 命中為標題擴充掃到主文留言主張節，逐檔處置另批；Q16W 遷移警告 3）。無新增頁，全庫維持 131 頁，版號照規則升 patch；evaluation-supplement-index claim 表只收彙總主張（補表批次口徑）。
+
 ## v2.20.0 — 2026-12-28
 
 - 修訂批新增 2 頁（index 第 130–131 項）：Taigi 缺失三份證據來源檔補齊追蹤報告（帳號／路徑／裝置敘述泛化，與三份證據核對頁互連）、鐵道部地名對照表 44 組逐格轉錄校正表（只公開轉錄、原圖私人存檔、來源 withheld 登記 pq-039）。同名已公開件不重推。兩頁皆 L1×FU draft、publishable false、signoff pending cross-sign。全庫 129 頁→131 頁（L1 130 篇、L2 1 篇），index／README／purpose／manifest 同步，manifest 新增 2 筆 pending。版號裁量：新增主題頁升 minor。

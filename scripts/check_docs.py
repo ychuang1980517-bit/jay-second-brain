@@ -339,7 +339,14 @@ def q_checks(rel, fm, body, status):
                 out.append(("Q9", f"sources[{n}] 公開範圍未核實卻 independent:true"
                                    "（withheld 線索不計獨立來源）"))
     found, rows = _claim_table(body)
-    if not found:
+    # Q3 guides exemption (SCHEMA v2.13.0, 2026-12-29): guides/ are
+    # method/process entries; procedural narration is not fact-claim
+    # reconciliation, so no claim table is required there (external
+    # fact claims still need nearby sources, human-checked). Existing
+    # guides tables are kept and still checked row by row below; the
+    # coverage-wording Q3 applies repo-wide. Exemption is by directory,
+    # never guessed from content.
+    if not found and not (rel.parts and rel.parts[0] == "guides"):
         out.append(("Q3", "缺 claim 對帳表（附錄 claim/對帳小節須含"
                           "表格且至少一列主張）"))
     if re.search(r"覆蓋率[^\n]{0,30}100\s*%|claim 覆蓋[^\n]{0,20}100\s*%", body):
@@ -428,31 +435,49 @@ def q_checks(rel, fm, body, status):
                     rtype == "事實" and re.search(r"推論|發想", cells)):
                 out.append(("Q15", "推論/發想列入 claim 表事實列"
                                    "（移編者思考節，不入事實列）"))
-    # Q16/Q17/Q18 section markers. Q16: comment section head must mark
-    # article public scope + fact-verification status (無留言明標免).
-    # Q17: withheld/unverified source + comment summary in the public
-    # appendix without a public-article marker -- author must mark it
-    # public or move the summary to private; script cannot tell which.
+    # Q16/Q17/Q18 section markers (heuristic convergence 2026-12-29,
+    # SCHEMA v2.13.0). Q16 markers are the fixed sentences
+    # 「文章公開範圍：公開／非公開／未核實」+
+    # 「事實核實狀態：已核實／未核實」in the section head (300 chars);
+    # legacy loose wording only earns Q16W migration advisory, never a
+    # hard pass. Q17: withheld/unverified source + comment summary in
+    # the public appendix is exempt only by the fixed sentence
+    # 「文章公開範圍：公開」-- narrative wording such as 「公開來源補查」
+    # is not a marker (PR #140 regression). Section titles match
+    # 留言精華/留言節/留言摘要/留言主張. The no-comment exemption must
+    # be marked in the head and the section must hold no summary
+    # substance (no 留言者, short section); disposition-trace sections
+    # (公開版免做留言摘要 + trace sentence) pass by the same rule.
     for title, sec in _sections(body):
-        if re.search(r"留言精華|留言節", title):
-            if re.search(r"無留言|免做留言", sec):
+        if re.search(r"留言精華|留言節|留言摘要|留言主張", title):
+            head = title + sec[:300]
+            if (re.search(r"無留言|免做留言", head)
+                    and "留言者" not in sec and len(sec) <= 600):
                 continue
-            head = title + sec[:600]
-            scope_ok = bool(re.search(
-                r"公開範圍|公開文章|非公開|公開貼文|公開來源|公開粉專", head))
+            scope_m = re.search(r"文章公開範圍：\s*(公開|非公開|未核實)", head)
             fact_ok = bool(re.search(
-                r"事實核實|已核實|事實未核實|未核實|主張層|\bF[123]\b|\bFU\b",
-                head))
-            if not (scope_ok and fact_ok):
+                r"事實核實狀態：\s*(已核實|未核實)", head))
+            if not (scope_m and fact_ok):
+                legacy = bool(re.search(
+                    r"公開範圍|公開文章|非公開|公開貼文|公開來源|公開粉專",
+                    head)) and bool(re.search(
+                    r"事實核實|已核實|未核實|主張層|\bF[123]\b|\bFU\b", head))
                 missing = "、".join(
-                    x for x, ok in (("文章公開範圍", scope_ok),
+                    x for x, ok in (("文章公開範圍", bool(scope_m)),
                                     ("事實核實狀態", fact_ok)) if not ok)
-                out.append(("Q16", f"留言節缺{missing}標記"
-                                   "（節首兩標記；無留言明標者免）"))
-            if withheld_idx and not re.search(
-                    r"公開文章|公開貼文|公開來源", head):
+                if legacy:
+                    out.append(("Q16W", f"留言節{missing}標記為舊式寫法"
+                                        "（遷移定版句式「文章公開範圍：…；"
+                                        "事實核實狀態：…」）"))
+                else:
+                    out.append(("Q16", f"留言節缺{missing}定版標記"
+                                       "（節首「文章公開範圍：公開／非公開／"
+                                       "未核實；事實核實狀態：已核實／未核實」；"
+                                       "無留言明標者免）"))
+            if withheld_idx and not (scope_m and scope_m.group(1) == "公開"):
                 out.append(("Q17", "有公開範圍未核實來源且公開附錄有留言摘要"
-                                   "未明標公開文章（明標公開來源，或摘要全入私人）"))
+                                   "未明標「文章公開範圍：公開」"
+                                   "（明標公開，或摘要全入私人留處置留痕）"))
         if "編者思考" in title:
             if not re.search(r"推論|發想", title) and not re.search(
                     r"推論明標|明標推論|以下為推論|發想", sec[:300]):
