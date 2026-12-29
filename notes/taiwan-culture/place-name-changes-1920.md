@@ -203,6 +203,7 @@ updated: 2026-12-18
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/railway-place-name-transcription-44|鐵道部地名對照表 44 組逐格轉錄校正表]]
 - [[notes/taiwan-culture/japanese-era-rural-life-footage|自稱日治時期農村生活錄影（待核，影像入口與判讀框架）]]
+- [[notes/taiwan-culture/houjia-roundabout-tainan-history|後甲圓環演變主張]]
 
 反向連結清單（2026-12-17 逐條核對公開 repo 現行版；簽核 publishable 前清零，不擅自改其他篇）：
 
