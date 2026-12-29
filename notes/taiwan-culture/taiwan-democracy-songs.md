@@ -291,3 +291,4 @@ updated: 2026-12-17
 ## 相關連結
 
 - [[notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan|cheng-nan-jung-yeh-chu-lan]]
+- [[notes/taiwan-culture/taiwan-folk-song-post-folk-era|民歌與「後民歌時代」論述]]
