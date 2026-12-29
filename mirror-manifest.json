@@ -6,14 +6,14 @@
    "owner": "arwen",
    "notebook": "second-brain-method",
    "status": "mirrored",
-   "mirrored_hash": "d96c82c813531f61"
+   "mirrored_hash": "60d53b6659e3a823"
   },
   {
    "path": "README.md",
    "owner": "arwen",
    "notebook": "second-brain-method",
    "status": "mirrored",
-   "mirrored_hash": "33f35977fbf6c82f"
+   "mirrored_hash": "19e08374cb633692"
   },
   {
    "path": "SCHEMA.md",
@@ -27,7 +27,7 @@
    "owner": "arwen",
    "notebook": "guides",
    "status": "mirrored",
-   "mirrored_hash": "8c09fbcbd3c83221"
+   "mirrored_hash": "97f77b5f11cfdc25"
   },
   {
    "path": "guides/ai-team-free-record.md",
@@ -55,7 +55,7 @@
    "owner": "arwen",
    "notebook": "guides",
    "status": "mirrored",
-   "mirrored_hash": "024a6f3cbabab59f"
+   "mirrored_hash": "7306ad111a2beba0"
   },
   {
    "path": "guides/second-brain-decision-log.md",
@@ -69,21 +69,21 @@
    "owner": "arwen",
    "notebook": "taigi-production",
    "status": "mirrored",
-   "mirrored_hash": "aef215bb6bc46c5b"
+   "mirrored_hash": "a1f691f9072775ad"
   },
   {
    "path": "guides/taigi-production/Taigi_Production_Runtime_instructions.md",
    "owner": "arwen",
    "notebook": "taigi-production",
    "status": "mirrored",
-   "mirrored_hash": "0bde577dba6468d8"
+   "mirrored_hash": "336ae97edfd060d9"
   },
   {
    "path": "guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md",
    "owner": "arwen",
    "notebook": "taigi-production",
    "status": "mirrored",
-   "mirrored_hash": "02cb0aa576ddc2a8"
+   "mirrored_hash": "fe524e27ee849669"
   },
   {
    "path": "guides/taigi-production/analysis.md",
@@ -139,7 +139,7 @@
    "owner": "arwen",
    "notebook": "second-brain-method",
    "status": "mirrored",
-   "mirrored_hash": "5c48767707483b80"
+   "mirrored_hash": "3ec9f87d4b99dbf3"
   },
   {
    "path": "notes/ai-cli/fcc-team-integration.md",
@@ -951,7 +951,7 @@
    "owner": "arwen",
    "notebook": "second-brain-method",
    "status": "mirrored",
-   "mirrored_hash": "a3630b50820731bd"
+   "mirrored_hash": "40fd87adb17af0b0"
   }
  ]
 }
