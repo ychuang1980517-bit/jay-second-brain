@@ -11,11 +11,16 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q13): status/quality consistency, F2 independent-source count,
-claim reconciliation table, per-source independent field, role name
-YEN in body, wikilink path resolution + reverse link. Default CI mode
-reports Q1-Q9 as warnings for the whole repo (legacy backlog must not
-break CI); `--pre-push [file...]` makes them hard FAIL for the scoped
+Q1-Q18; Q14-Q18 added 2026-12-29): status/quality consistency, F2
+independent-source count, claim reconciliation table, per-source
+independent field, role name YEN in body, wikilink path resolution +
+reverse link, attribution-row locator (Q14), inference rows kept out
+of claim fact rows (Q15), comment-section public-scope/fact-status
+markers (Q16), non-public comment summaries kept out of the public
+appendix (Q17), editor-thinking inference marker + depth exclusion
+(Q18). Default CI mode reports Q1-Q18 as warnings for the whole repo
+(legacy backlog must not break CI); `--pre-push [file...]` makes them
+hard FAIL for the scoped
 batch files only (no file = git-changed .md; `--pre-push --all` = every
 entry, audit mode). Push only after the scoped run passes; see SCHEMA
 "推前 L2 自查硬檢查".
@@ -52,7 +57,7 @@ SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "othe
 SOURCE_FIELDS = ("title", "url", "accessed", "type")
 errors, warnings = [], []
 
-# ---- pre-push scope (Q1-Q13 hard only for scoped batch files) ----
+# ---- pre-push scope (Q1-Q18 hard only for scoped batch files) ----
 PRE_PUSH = "--pre-push" in sys.argv[1:]
 PRE_ALL = "--all" in sys.argv[1:]
 _scope_args = [a for a in sys.argv[1:] if a not in ("--pre-push", "--all")]
@@ -119,7 +124,7 @@ if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
 
 
-# ---- Q1-Q13 pre-push L2 self-check (notes/ + guides/ entries) ----
+# ---- Q1-Q18 pre-push L2 self-check (notes/ + guides/ entries) ----
 def _fm_block(fm, key):
     """Indented sub-fields of a frontmatter mapping block, as dict."""
     m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
@@ -186,6 +191,56 @@ def _claim_table(body):
             all_rows.extend(rows)
     return bool(all_rows), all_rows
 
+def _claim_tables(body):
+    """[(header_cells, rows)] for claim/對帳 tables (Q14/Q15 need the
+    列型/定位 columns when present; older tables lack them)."""
+    tables, lines = [], body.splitlines()
+    for i, line in enumerate(lines):
+        h = re.match(r"^#{1,6}\s+(.*)$", line)
+        if not h or not re.search(r"claim|對帳|主張與來源對照|主張對照",
+                                  h.group(1), re.I):
+            continue
+        header, rows, seen_sep = None, [], False
+        for nxt in lines[i + 1:]:
+            if re.match(r"^#{1,6}\s+", nxt) and rows:
+                break
+            if re.match(r"^\|?[\s:|-]+\|?$", nxt) and "-" in nxt:
+                seen_sep = True; continue
+            if nxt.strip().startswith("|"):
+                cells = [c.strip() for c in nxt.strip().strip("|").split("|")]
+                if not seen_sep:
+                    header = cells
+                else:
+                    rows.append(cells)
+            elif rows:
+                break
+        if rows:
+            tables.append((header or [], rows))
+    return tables
+
+def _sections(body):
+    """[(heading_title, section_text)] split at same-or-higher level."""
+    lines, out = body.splitlines(), []
+    for i, line in enumerate(lines):
+        h = re.match(r"^(#{1,6})\s+(.*)$", line)
+        if not h:
+            continue
+        lvl, j = len(h.group(1)), i + 1
+        while j < len(lines):
+            h2 = re.match(r"^(#{1,6})\s+", lines[j])
+            if h2 and len(h2.group(1)) <= lvl:
+                break
+            j += 1
+        out.append((h.group(2), "\n".join(lines[i + 1:j])))
+    return out
+
+# Q14 locator marker: chapter/section, page, or timestamp. The script
+# only checks a locator exists; whether an attribution sentence was
+# written as a fact sentence stays human judgment (SCHEMA Q14).
+_LOCATOR = re.compile(
+    r"第[一二三四五六七八九十百千\d]+[章節篇]|書頁|頁\s*\d|p\.\s*\d|"
+    r"pp\.\s*\d|時間碼|\b\d{1,2}:\d{2}(:\d{2})?\b|定位[:：]\s*\S")
+
 _PLATFORM_HOSTS = {"doi.org", "arxiv.org", "zenodo.org", "archive.org",
                    "youtube.com", "www.youtube.com", "medium.com",
                    "facebook.com", "www.facebook.com"}
@@ -206,7 +261,7 @@ def _publisher_key(url):
     return host
 
 def q_checks(rel, fm, body, status):
-    """Return [(code, msg)] Q1-Q13 violations for one entry.
+    """Return [(code, msg)] Q1-Q18 violations for one entry.
     Claim-row F2 source-count is advisory only (returned as Q2W):
     the template entry itself has F2 rows resting on one archive
     source, so that call stays with human sign-off, not the script."""
@@ -354,6 +409,55 @@ def q_checks(rel, fm, body, status):
                           "或降摘要範圍只寫公開查證部分）"))
     elif re.search(r"公開範圍未核實", body):
         out.append(("Q9W", f"公開範圍未核實 {len(re.findall(r'公開範圍未核實', body))} 處待逐篇核實或降摘要範圍"))
+    # Q14/Q15 claim row types (2026-12-21 ruling, scripted 2026-12-29).
+    # Messages never quote row content (Q17 privacy routing).
+    for header, trows in _claim_tables(body):
+        type_i = header.index("列型") if "列型" in header else None
+        loc_i = header.index("定位") if "定位" in header else None
+        for row in trows:
+            cells = " | ".join(row)
+            rtype = row[type_i] if type_i is not None and type_i < len(row) else ""
+            if "歸屬" in rtype or re.search(r"(^|\|)\s*歸屬[；:：]", cells):
+                loc_cell = row[loc_i] if loc_i is not None and loc_i < len(row) else ""
+                if loc_cell and loc_cell not in ("—", "-", "待補", "無"):
+                    pass
+                elif not _LOCATOR.search(cells):
+                    out.append(("Q14", "claim 表歸屬列缺定位（章節/頁碼/時間碼；"
+                                       "無定位的作者認為降附錄）"))
+            if re.search(r"推論|發想", rtype) or (
+                    rtype == "事實" and re.search(r"推論|發想", cells)):
+                out.append(("Q15", "推論/發想列入 claim 表事實列"
+                                   "（移編者思考節，不入事實列）"))
+    # Q16/Q17/Q18 section markers. Q16: comment section head must mark
+    # article public scope + fact-verification status (無留言明標免).
+    # Q17: withheld/unverified source + comment summary in the public
+    # appendix without a public-article marker -- author must mark it
+    # public or move the summary to private; script cannot tell which.
+    for title, sec in _sections(body):
+        if re.search(r"留言精華|留言節", title):
+            if re.search(r"無留言|免做留言", sec):
+                continue
+            head = title + sec[:600]
+            scope_ok = bool(re.search(
+                r"公開範圍|公開文章|非公開|公開貼文|公開來源|公開粉專", head))
+            fact_ok = bool(re.search(
+                r"事實核實|已核實|事實未核實|未核實|主張層|\bF[123]\b|\bFU\b",
+                head))
+            if not (scope_ok and fact_ok):
+                missing = "、".join(
+                    x for x, ok in (("文章公開範圍", scope_ok),
+                                    ("事實核實狀態", fact_ok)) if not ok)
+                out.append(("Q16", f"留言節缺{missing}標記"
+                                   "（節首兩標記；無留言明標者免）"))
+            if withheld_idx and not re.search(
+                    r"公開文章|公開貼文|公開來源", head):
+                out.append(("Q17", "有公開範圍未核實來源且公開附錄有留言摘要"
+                                   "未明標公開文章（明標公開來源，或摘要全入私人）"))
+        if "編者思考" in title:
+            if not re.search(r"推論|發想", title) and not re.search(
+                    r"推論明標|明標推論|以下為推論|發想", sec[:300]):
+                out.append(("Q18", "編者思考節缺推論明標"
+                                   "（標題或節首明標推論/發想）"))
     # Q11 signoff semantics (advisory)
     reviewed = _fm_block(fm, "reviewed") or {}
     signoff = (reviewed.get("signoff") or "").strip()
@@ -588,7 +692,7 @@ for md in md_files:
     if m and datetime.date.fromisoformat(m.group(1)) < today:
         warnings.append(f"{rel}: stale_after {m.group(1)} expired")
 
-    # Q1-Q13 pre-push L2 self-check (notes/ + guides/ entries).
+    # Q1-Q18 pre-push L2 self-check (notes/ + guides/ entries).
     if rel.parts and rel.parts[0] in ("notes", "guides"):
         for code, msg in q_checks(rel, fm, text[end + 4:], scalar("status")):
             if code.endswith("W"):  # advisory, never hard
@@ -603,7 +707,8 @@ for md in md_files:
                     warnings.append(f"{rel}: [{code}] {msg} (pre-push backlog)")
 
     # Knowledge-quality form warnings (SCHEMA v2.8.0, warn-only, notes/ only).
-    # Main text excludes frontmatter and the 出處與回訪 / 附錄 / 相關 sections,
+    # Main text excludes frontmatter and the 出處與回訪 / 附錄 / 相關 /
+    # 編者思考 sections (Q18: editor thinking never counts as depth),
     # so appendix length never inflates main-text depth.
     if rel.parts and rel.parts[0] == "notes":
         body = text[end + 4:]
@@ -612,7 +717,7 @@ for md in md_files:
             heading = re.match(r"^#{1,6}\s+(.*)$", line)
             if heading:
                 in_excluded = any(k in heading.group(1)
-                                  for k in ("出處與回訪", "附錄", "相關"))
+                                  for k in ("出處與回訪", "附錄", "相關", "編者思考"))
                 if in_excluded:
                     continue
             if not in_excluded:
