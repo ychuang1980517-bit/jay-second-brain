@@ -305,3 +305,4 @@ updated: 2026-12-17
 
 - [[notes/taiwan-culture/kheh-lang-not-hakka-name|kheh-lang-not-hakka-name]]
 - [[notes/taiwan-culture/lin-panlong-taiwan-classics|lin-panlong-taiwan-classics]]
+- [[notes/taiwan-culture/taiwan-miracle-taigi-decline|台灣奇蹟反諷與台語衰退]]
