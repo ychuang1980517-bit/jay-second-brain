@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.21.0 — 2026-12-30
+
+- index 同步補列 104 頁（index 第 132–235 項）：2026-12-29 舊定稿 12 篇與臉書批次入庫頁逐頁對帳 frontmatter 標題與路徑入 index，README／purpose 頁數同步。全庫 131 頁→235 頁（L1 234 篇、L2 1 篇蔡阿信），全數 draft、publishable false、待人工簽核；index 同步不等於公開範圍逐篇核實完成（Q9W 追蹤仍在）、不等於鏡像完成（manifest pending 照 owner 分工另批）。版號裁量：新增主題頁入目錄，升 minor。
+- 自動化閘門提前糾正（每日健檢為最後防線）：check_docs 新增 Q19 frontmatter YAML 縮排檢查（奇數空格縮排，2026-12-30 健檢 61 頁 1 空格縮排）、Q20 index 覆蓋檢查（notes／guides 內容頁未列 index，健檢 104 頁）、Q21 sources 標 public_scope: public 卻缺 url 且非 withheld-private 格式檢查（健檢 3 頁）。口徑照既有：CI 全庫 WARN backlog、--pre-push 範圍內硬擋；成對測試 scripts/test_check_docs_q19q21.py。
+
 ## v2.20.1 — 2026-12-29
 
 - SCHEMA 修訂 v2.13.0（1-b-5／1-b-6，差異表兩邊仝版確認）：`guides/` 方法／流程型條目免 claim 對帳表（外部事實主張仍須就近附來源、既有 7 檔 claim 表保留照查、`notes/` 含 ai-tools 必備不豁免）；Q16 留言節標記定版句式（「文章公開範圍：公開／非公開／未核實；事實核實狀態：已核實／未核實」，舊式寫法 Q16W 警告待遷移）、Q17 只認節首明標「文章公開範圍：公開」、節標題辨識擴留言摘要／留言主張、無留言豁免須節首明標且無摘要實質。check_docs 同步實作，成對測試擴充五組。backlog 48→43（Q3 19→10 guides 豁免 9 檔；Q16／Q17 各新增 2 命中為標題擴充掃到主文留言主張節，逐檔處置另批；Q16W 遷移警告 3）。無新增頁，全庫維持 131 頁，版號照規則升 patch；evaluation-supplement-index claim 表只收彙總主張（補表批次口徑）。

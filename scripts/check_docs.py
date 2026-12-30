@@ -11,14 +11,16 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q18; Q14-Q18 added 2026-12-29): status/quality consistency, F2
+Q1-Q21; Q14-Q18 added 2026-12-29, Q19-Q21 added 2026-12-30): status/quality consistency, F2
 independent-source count, claim reconciliation table, per-source
 independent field, role name YEN in body, wikilink path resolution +
 reverse link, attribution-row locator (Q14), inference rows kept out
 of claim fact rows (Q15), comment-section public-scope/fact-status
 markers (Q16), non-public comment summaries kept out of the public
 appendix (Q17), editor-thinking inference marker + depth exclusion
-(Q18). Default CI mode reports Q1-Q18 as warnings for the whole repo
+(Q18), frontmatter YAML indentation (Q19), index coverage (Q20),
+public-scope source missing url (Q21). Default CI mode reports
+Q1-Q21 as warnings for the whole repo
 (legacy backlog must not break CI); `--pre-push [file...]` makes them
 hard FAIL for the scoped
 batch files only (no file = git-changed .md; `--pre-push --all` = every
@@ -123,8 +125,27 @@ cv = re.search(r"^## (v[\d.]+)", chg, re.M)
 if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
 
+# Q20 index coverage (2026-12-30 health check: 104 content pages not
+# listed in index). CI warn backlog; --pre-push scoped page (or
+# index.md itself in scope) hard-fails, same caliber as Q1-Q19/Q21.
+_listed = set(re.findall(r"^\| \d+ \|[^|]+\| `([^`]+)` \|", idx, re.M))
+for _md in md_files:
+    _rel = _md.relative_to(ROOT)
+    if not (_rel.parts and _rel.parts[0] in ("notes", "guides")):
+        continue
+    if str(_rel) in _listed:
+        continue
+    _msg = "內容頁未列入 index.md（補 index 列：標題/路徑/狀態）"
+    if in_scope(_rel) or in_scope(Path("index.md")):
+        prepush_failures.append((str(_rel), "Q20", _msg))
+        errors.append(f"{_rel}: [Q20] {_msg}")
+    else:
+        prepush_backlog.append((str(_rel), "Q20", _msg))
+        if not PRE_PUSH:
+            warnings.append(f"{_rel}: [Q20] {_msg} (pre-push backlog)")
 
-# ---- Q1-Q18 pre-push L2 self-check (notes/ + guides/ entries) ----
+
+# ---- Q1-Q21 pre-push L2 self-check (notes/ + guides/ entries) ----
 def _fm_block(fm, key):
     """Indented sub-fields of a frontmatter mapping block, as dict."""
     m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
@@ -261,7 +282,7 @@ def _publisher_key(url):
     return host
 
 def q_checks(rel, fm, body, status):
-    """Return [(code, msg)] Q1-Q18 violations for one entry.
+    """Return [(code, msg)] Q1-Q21 violations for one entry.
     Claim-row F2 source-count is advisory only (returned as Q2W):
     the template entry itself has F2 rows resting on one archive
     source, so that call stays with human sign-off, not the script."""
@@ -547,6 +568,30 @@ def q_checks(rel, fm, body, status):
     if re.search(r"\bYEN\b", fm):
         out.append(("Q5W", "frontmatter 出現 YEN（建議同步改角色名，"
                            "警告不硬擋）"))
+    # Q19 frontmatter YAML indentation (2026-12-30 health check: 61
+    # pages used 1-space indentation, invalid/inconsistent YAML).
+    # SCHEMA template is 2-space; any odd leading-space count or tab
+    # indentation in frontmatter is flagged. Deterministic, no yaml
+    # dependency in CI.
+    _bad_indent = [i + 1 for i, ln in enumerate(fm.splitlines())
+                   if ln.strip() and (ln.startswith("\t")
+                                      or (len(ln) - len(ln.lstrip(" "))) % 2 == 1)]
+    if _bad_indent:
+        out.append(("Q19", f"frontmatter YAML 縮排非標準 2 空格"
+                           f"（奇數空格/tab，第 {_bad_indent[:5]} 行；"
+                           "改 2 空格縮排）"))
+    # Q21 public source missing url (2026-12-30 health check: 3 pages
+    # marked public_scope: public with no url and not the
+    # withheld-private intentional-no-url format).
+    for _item in _source_items(fm):
+        if _item.get("_plain"):
+            continue
+        _scope = (_item.get("public_scope") or "").split("#")[0].strip().strip('"').strip("'")
+        _url = (_item.get("url") or "").strip().strip('"').strip("'")
+        if _scope == "public" and _url in ("", "null", "~"):
+            out.append(("Q21", "sources 標 public_scope: public 卻缺 url"
+                               "（補公開 url，或改 withheld-private 登記格式）"))
+            break
     return out
 
 # Resolved outgoing wikilinks per file (for Q6 reverse-link check).
@@ -747,7 +792,7 @@ for md in md_files:
     if m and datetime.date.fromisoformat(m.group(1)) < today:
         warnings.append(f"{rel}: stale_after {m.group(1)} expired")
 
-    # Q1-Q18 pre-push L2 self-check (notes/ + guides/ entries).
+    # Q1-Q21 pre-push L2 self-check (notes/ + guides/ entries).
     if rel.parts and rel.parts[0] in ("notes", "guides"):
         for code, msg in q_checks(rel, fm, text[end + 4:], scalar("status")):
             if code.endswith("W"):  # advisory, never hard
